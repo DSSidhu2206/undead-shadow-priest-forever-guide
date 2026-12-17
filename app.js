@@ -18,7 +18,7 @@
 
   const lookup = new Map(entries.map((e) => [e.name.toLowerCase(), e]));
   const escaped = entries.map((e) => e.name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
-  const pattern = `(?<![A-Za-z0-9'])(${escaped.join("|")})(?![A-Za-z0-9'])`;
+  const pattern = `\\b(${escaped.join("|")})\\b`;
   const testRegex = new RegExp(pattern, "i");
   const masterRegex = new RegExp(pattern, "gi");
 
