@@ -121,8 +121,8 @@
 
   <div class="callout gold">
     <div class="callout-title">Verified Forever 1.60.2 Stat Priority (Leveling vs. PvE Raid vs. EU PvP)</div>
-    <strong>Levels 1&ndash;39:</strong> <code>Wand DPS &gt;&gt; Spirit &gt; Spell Power (Forever Staves!) &gt; Intellect &gt; Stamina</code> &mdash; Forever re-itemized staves with massive Spell Power (+26 to +44 SP!), while Spirit + <em>Spirit Tap (5/5)</em> eliminates drinking.<br/>
-    <strong>Levels 40&ndash;59 (Shadowform 50% Mana Discount):</strong> <code>Spell Power / Shadow Damage &gt; Spell Crit (DoTs crit!) &gt; Spirit &gt; Stamina &gt; Intellect</code>.<br/>
+    <strong>Levels 1&ndash;39 (Solo Questing):</strong> <code>Wand DPS &gt;&gt; Spirit &gt; Spell Power (Forever Staves!) &gt; Intellect &gt; Stamina</code> &mdash; Spirit + <em>Spirit Tap (5/5)</em> eliminates drinking while wanding.<br/>
+    <strong>Levels 40&ndash;59 (Shadowform 50% Mana Discount + EU PvP):</strong> <code>Spell Power / Shadow Damage &gt; Spell Crit (DoTs crit!) &gt; Stamina / Intellect &gt; Spirit</code> &mdash; Intellect &amp; Stamina beat Spirit once Shadowform halves mana costs!<br/>
     <strong>Level 60 PvE Raiding:</strong> <code>Spell Hit (17% boss cap; 10% from Shadow Focus, ~7% from gear) &gt; Spell Power / Shadow Damage &gt; Spell Crit &gt; Intellect &gt; Spirit</code>.<br/>
     <strong>Level 60 EU PvP:</strong> <code>Spell Hit (3% PvP cap &mdash; covered by 3/5 Shadow Focus!) &gt; Stamina &ge; Spell Power / Shadow Damage &gt; Spell Crit &gt; Intellect &gt; Spirit</code>.
   </div>
@@ -788,7 +788,55 @@
     </tbody>
   </table>
 
-  <h2>Essential Shadow Priest Macros (Copy-Paste Ready)</h2>
+  <h2>Progressive "1-Button Smart" Leveling Macros (Verified Forever 1.60.2 Unlocks)</h2>
+  <p>
+    WoW blocks macros from reading HP/Mana/Level directly, so these 3 progressive macros pack <strong>Auto-Target + Rotation + Self-Shield (<code>Alt+1</code>) + Self-Heal (<code>Shift+1</code>) + Burst/Execute (<code>Ctrl+1</code>)</strong> onto a single button (<code>1</code>). Spell ranks upgrade automatically when you train &mdash; only swap versions at Lv 10 and Lv 40!
+  </p>
+
+  <div class="grid-3">
+    <div class="card">
+      <div class="card-header">V1: Levels 5&ndash;9 (Wand + SW:P)</div>
+      <p style="font-size:7.4pt;margin-bottom:4px;">Unlocks: SW:P (Lv 4), Wand (Lv 5), PW:S (Lv 6). Tap <code>1</code> to auto-target &amp; wand; <code>Alt+1</code> Shield; <code>Shift+1</code> Heal.</p>
+      <pre>#showtooltip
+/cast [mod:shift,@player] Lesser Heal
+/cast [mod:alt,@player] Power Word: Shield
+/stopmacro [mod:shift][mod:alt]
+/targetenemy [noexists][dead]
+/castsequence reset=target/combat Shadow Word: Pain, !Shoot</pre>
+    </div>
+
+    <div class="card">
+      <div class="card-header">V2: Levels 10&ndash;39 (Mind Blast + DP)</div>
+      <p style="font-size:7.4pt;margin-bottom:4px;">Unlocks: Mind Blast (10), Heal (16), Flash Heal &amp; Devouring Plague (20). Use <code>Lesser Heal</code> 10&ndash;15, <code>Heal</code> 16&ndash;19, <code>Flash Heal</code> 20+.</p>
+      <pre>#showtooltip
+/cast [mod:shift,@player] Flash Heal
+/cast [mod:alt,@player] Power Word: Shield
+/cast [mod:ctrl] Devouring Plague
+/stopmacro [mod:shift][mod:alt][mod:ctrl]
+/targetenemy [noexists][dead]
+/castsequence reset=target/combat Mind Blast, Shadow Word: Pain, !Shoot</pre>
+    </div>
+
+    <div class="card">
+      <div class="card-header">V3: Levels 40&ndash;60 (Shadowform + SW:D)</div>
+      <p style="font-size:7.4pt;margin-bottom:4px;">Unlocks: Shadow Word: Death (32), Shadowform (40). <code>Shift+1</code> auto-cancels Shadowform &amp; heals; <code>Ctrl+1</code> executes with SW:Death!</p>
+      <pre>#showtooltip
+/cancelform [mod:shift,stance:1]
+/cast [mod:shift,@player] Flash Heal
+/cast [mod:alt,@player] Power Word: Shield
+/cast [mod:ctrl] Shadow Word: Death
+/stopmacro [mod:shift][mod:alt][mod:ctrl]
+/targetenemy [noexists][dead]
+/castsequence reset=target/combat Mind Blast, Shadow Word: Pain, Mind Flay, Mind Flay, !Shoot</pre>
+    </div>
+  </div>
+
+  <div class="callout gold">
+    <div class="callout-title">How to Add &amp; Bind Macros (30 Seconds)</div>
+    Type <code>/m</code> &rarr; select your Priest's tab &rarr; <strong>New</strong> &rarr; pick the <strong>red <code>?</code> icon</strong> (so icons/cooldowns show automatically) &rarr; paste &rarr; <strong>Save</strong> &rarr; drag onto Action Bar slot <code>1</code>. Use <code>Esc &rarr; Options &rarr; Keybindings &rarr; Quick Keybind Mode</code> to bind keys fast, and unbind default <code>Shift+1</code>/<code>Ctrl+1</code> (Action Page / Pet Bar) so modifiers fire cleanly!
+  </div>
+
+  <h2>Essential EU PvP &amp; Dual Spec Macros (1-Click Copy)</h2>
   <div class="grid-2">
     <div>
       <h3>1. Stopcasting Silence (Instant Interrupt)</h3>
@@ -801,23 +849,24 @@
 /stopcasting
 /cast Psychic Scream</pre>
 
-      <h3>3. No-Cancel Wand Shoot (Never Turns Off!)</h3>
-      <pre>#showtooltip Shoot
-/cast !Shoot</pre>
+      <h3>3. Inner Focus + Free Crit Burst</h3>
+      <pre>#showtooltip Devouring Plague
+/cast Inner Focus
+/cast Devouring Plague</pre>
     </div>
     <div>
       <h3>4. Smart Mouseover Dispel Magic (Ally OR Enemy!)</h3>
       <pre>#showtooltip Dispel Magic
+/stopcasting
 /cast [@mouseover,exists,nodead][] Dispel Magic</pre>
 
       <h3>5. Mouseover Power Word: Shield (Self Fallback)</h3>
       <pre>#showtooltip Power Word: Shield
 /cast [@mouseover,help,nodead][help,nodead][@player] Power Word: Shield</pre>
 
-      <h3>6. Inner Focus + Big Burst (Mind Blast / DP)</h3>
-      <pre>#showtooltip Mind Blast
-/cast Inner Focus
-/cast Mind Blast</pre>
+      <h3>6. Dual Spec Healer Mouseover Penance (Lv 40+)</h3>
+      <pre>#showtooltip Penance
+/cast [@mouseover,exists,nodead][] Penance</pre>
     </div>
   </div>
 
