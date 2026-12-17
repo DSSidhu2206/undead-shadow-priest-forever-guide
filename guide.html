@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>The Forsaken Grimoire — Undead Shadow Priest 1–60 Guide (WoW Classic Forever 1.60.2)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ==================== COVER PAGE ==================== -->
+<section class="cover-page">
+  <img class="cover-bg" src="assets/cover_undead_spriest.jpg" alt="Undead Shadow Priest before Undercity" />
+  <div class="cover-overlay"></div>
+  <div class="cover-frame"></div>
+
+  <div class="cover-top">
+    <div class="cover-kicker">WoW Classic Forever &bull; Patch 1.60.1 / 1.60.2 &bull; Updated Dec 17, 2026</div>
+  </div>
+
+  <div class="cover-bottom">
+    <div class="cover-title">THE FORSAKEN GRIMOIRE</div>
+    <div class="cover-title-sub">Undead Shadow Priest 1&ndash;60 Complete Guide</div>
+    <div class="cover-divider"></div>
+    <p class="cover-desc">
+      The up-to-date December 2026 leveling, gear, talent, gold, profession, Dual Spec, and EU PvP survival compendium for Undead Shadow Priests in WoW Classic Forever &mdash; covering every 2&ndash;5 level gear jump across all 16 slots, Forever's 9 new dungeons, exact Guaranteed/Drop/AH sources, spell training priorities, and 1v1 PvP matchups.
+    </p>
+    <div class="cover-meta-grid">
+      <div class="cover-meta-card">
+        <div class="cover-meta-label">Race &amp; Faction</div>
+        <div class="cover-meta-val">Undead &bull; Horde</div>
+      </div>
+      <div class="cover-meta-card">
+        <div class="cover-meta-label">Primary Spec</div>
+        <div class="cover-meta-val">Shadow (PvP / Solo)</div>
+      </div>
+      <div class="cover-meta-card">
+        <div class="cover-meta-label">Lv 40 Dual Spec</div>
+        <div class="cover-meta-val">Disc (Penance) / Holy</div>
+      </div>
+      <div class="cover-meta-card">
+        <div class="cover-meta-label">Target Realm</div>
+        <div class="cover-meta-val">EU PvP &bull; 1.60.2</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== CHAPTER 1: OVERVIEW & FOREVER 1.60.2 ==================== -->
+<section>
+  <div class="chapter-header">
+    <h1>Overview &amp; Classic Forever 1.60.1 / 1.60.2 Meta</h1>
+    <span class="chapter-num">Chapter I</span>
+  </div>
+
+  <div class="toc-grid">
+    <div class="toc-item"><div class="toc-num">01</div><div class="toc-text"><strong>Forever 1.60.2 Meta &amp; Alt Synergy</strong><span>Verified Dec 17, 2026 mechanics + Hunter 35</span></div></div>
+    <div class="toc-item"><div class="toc-num">02</div><div class="toc-text"><strong>1&ndash;60 Leveling Roadmap &amp; EU PvP</strong><span>Zones, 9 new Forever dungeons &amp; gank tips</span></div></div>
+    <div class="toc-item"><div class="toc-num">03</div><div class="toc-text"><strong>All-Slot Gear Progression (2&ndash;5 Lvls)</strong><span>Every slot tagged Guaranteed, Drop, or AH</span></div></div>
+    <div class="toc-item"><div class="toc-num">04</div><div class="toc-text"><strong>Talent Builds &amp; Dual Spec (Lv 40)</strong><span>1&ndash;39 Wand, 40&ndash;60 Shadow, Disc Penance &amp; PvP</span></div></div>
+    <div class="toc-item"><div class="toc-num">05</div><div class="toc-text"><strong>Spell Training, Quests &amp; Gold Plan</strong><span>Hit 140&ndash;150g at Lv 40 for Mount + Dual Spec</span></div></div>
+    <div class="toc-item"><div class="toc-num">06</div><div class="toc-text"><strong>Professions, Consumables &amp; Addons</strong><span>Food XP buffs, Campfires, First Aid &amp; UI</span></div></div>
+    <div class="toc-item"><div class="toc-num">07</div><div class="toc-text"><strong>Rotation, 1v1 PvP &amp; Macros</strong><span>SW:Death, 5SR, 8 class matchups &amp; macros</span></div></div>
+    <div class="toc-item"><div class="toc-num">KEY</div><div class="toc-text"><strong>Source Badge Legend</strong><span><span class="badge b-guar">Guaranteed</span> <span class="badge b-drop">Drop</span> <span class="badge b-ah">AH</span></span></div></div>
+  </div>
+
+  <h2>What's True in WoW Classic Forever (As of December 17, 2026)</h2>
+  <p>
+    Ignore outdated 2019 Classic guides &mdash; <strong>WoW Classic Forever (Patch 1.60.1 / 1.60.2)</strong> significantly modernized Shadow Priest, Discipline healing, racials, dungeons, and leveling flow:
+  </p>
+
+  <div class="grid-2">
+    <div class="card">
+      <div class="card-header">Shadow &amp; Disc Priest 1.60.2 Mechanics</div>
+      <ul>
+        <li><strong>Shadowform (Lv 40):</strong> Now grants a massive <strong>50% mana cost reduction to Shadow spells</strong> alongside +Shadow damage and 15% physical DR &mdash; eliminating old-Classic OOM misery.</li>
+        <li><strong>DoTs Can Crit:</strong> <em>Shadow Word: Pain</em> and <em>Devouring Plague</em> ticks can critically strike, scaling hard in PvP.</li>
+        <li><strong>Devouring Plague (Lv 20 Baseline):</strong> Unlocked for all Priests at 20 on a ~24s CD (no longer Undead-only); <em>Fear Ward</em> is also unlinked from race.</li>
+        <li><strong>Shadow Word: Death (Lv 32+):</strong> Instant Shadow execute; deals <strong>30% max HP recoil</strong> if target survives (0 recoil if it misses).</li>
+        <li><strong>Vampiric Embrace (Nov 2026 Hotfix):</strong> 30s CD active buff; heals party for <strong>10%</strong> of Shadow dmg dealt, with a <strong>+100% self-heal bonus (20% to you)</strong>; unresistable, cannot crit.</li>
+        <li><strong>Shadow Weaving &amp; Dark Inspiration:</strong> Shadow Weaving is now a <strong>personal</strong> damage amp; <em>Dark Inspiration</em> lets Mind Blast/Mind Flay boost party Spirit/mana regen.</li>
+        <li><strong>Disc Penance Buffed (1.60.1/1.60.2):</strong> Discipline's <em>Penance</em> received major healing buffs, making Disc your strongest Lv 40 Dual Spec for dungeons &amp; BGs.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="card-header">Undead Racials &amp; Parked Lv 35 Hunter Synergy</div>
+      <ul>
+        <li><strong>Why Still Undead on EU PvP?</strong> <strong>Will of the Forsaken (WotF)</strong> remains S-tier on EU PvP (breaks Fear/Charm/Sleep vs Warlocks, Warriors, mirror Priests). <strong>Touch of Weakness</strong> reduces melee dmg and can proc <em>Blackout</em> stuns. <strong>Cannibalize</strong> gives free HP recovery off Humanoids/Undead.</li>
+        <li><strong>Forever Leveling Rules:</strong> Dungeon trash XP is reduced while <strong>dungeon quest XP &amp; rewards</strong> are heavily boosted &mdash; do <strong>one quest-loaded clear</strong> per dungeon, not endless trash spam.</li>
+        <li><strong>Free XP Bonuses:</strong> Crafted <strong>Cooking food</strong> grants minor XP buffs alongside stats, and <strong>world campfires</strong> grant rested XP outdoors!</li>
+        <li><strong>Parked Lv 35 Hunter Setup:</strong> Park your Hunter in Undercity/Orgrimmar (rested XP) with <strong>Artisan (225&ndash;300)</strong> crafting cooldowns. Mail your Priest 4&times; 12&ndash;14 slot bags, <strong>Lesser Magic Wand (Lv 5)</strong>, <strong>Greater Magic Wand (Lv 13)</strong>, and 10g startup seed gold.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="callout gold">
+    <div class="callout-title">Stat Priority: Leveling (1&ndash;60) vs. Level 60 EU PvP</div>
+    <strong>Levels 1&ndash;39:</strong> <code>Wand DPS &gt;&gt; Spirit &gt; Intellect &gt; Stamina &gt; Spell/Shadow Damage</code> &mdash; Spirit + <em>Spirit Tap (5/5)</em> = zero drinking.<br/>
+    <strong>Levels 40&ndash;59 (Shadowform 50% Mana Discount):</strong> <code>Shadow/Spell Damage &ge; Spirit &gt; Stamina &gt; Intellect</code> &mdash; Stack <em>Shadoweave / Dreamweave / Forever Dungeon drops</em>.<br/>
+    <strong>Level 60 EU PvP:</strong> <code>Stamina &ge; Shadow/Spell Damage &gt; Spell Hit (3% PvP cap) &gt; Intellect &gt; Spirit</code> &mdash; Survive openers so critting DoTs + Silence + SW:Death finish them.
+  </div>
+</section>
+
+<!-- ==================== CHAPTER 2: LEVELING ROADMAP ==================== -->
+<section class="chapter-break">
+  <div class="chapter-header">
+    <h1>1&ndash;60 Horde Leveling Roadmap &amp; EU PvP Survival</h1>
+    <span class="chapter-num">Chapter II</span>
+  </div>
+
+  <div class="art-banner">
+    <img src="assets/banner_tirisfal.jpg" alt="Tirisfal Glades and Undercity at Twilight" />
+    <div class="art-banner-caption">Tirisfal Glades &amp; Lordaeron &mdash; Where Every Forsaken Shadow Priest Begins</div>
+  </div>
+
+  <p>
+    WoW Forever adds <strong>9 brand-new dungeons</strong> and <strong>4 new regions</strong> (<em>Zephras Isle, Riverglades, Shen'dralas, Mount Hyjal</em>) with 1,000+ new quests. Always grab all dungeon quests before entering &mdash; a single quest-driven clear gives massive XP and Forever-tuned blue gear.
+  </p>
+
+  <table>
+    <thead>
+      <tr>
+        <th style="width:9%">Level</th>
+        <th style="width:24%">Recommended Zones</th>
+        <th style="width:29%">Classic &amp; New Forever Dungeons</th>
+        <th style="width:38%">EU PvP &amp; Forever 1.60 Tips</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>1&ndash;6</strong></td>
+        <td>Deathknell (Tirisfal)</td>
+        <td>Equip <strong>Lesser Magic Wand</strong> at Lv 5!</td>
+        <td>Safe Horde zone. Train <em>SW: Pain</em> (Lv 4) &amp; <em>PW: Shield</em> (Lv 6). Cook crafted food for the Forever XP buff.</td>
+      </tr>
+      <tr>
+        <td><strong>6&ndash;12</strong></td>
+        <td>Tirisfal Glades (Brill)</td>
+        <td>Lv 10 Undead Priest Class Quest (Undercity).</td>
+        <td>Safe Horde zone. Put first 5 talent points (10&ndash;14) into <strong>Spirit Tap</strong>. Bind Hearthstone to Brill, then Undercity.</td>
+      </tr>
+      <tr>
+        <td><strong>12&ndash;16</strong></td>
+        <td>Silverpine Forest &rarr; The Barrens</td>
+        <td>Equip <strong>Greater Magic Wand</strong> (Lv 13). Clear <strong>RFC</strong> (14&ndash;16) &amp; <em>new</em> <strong>Hall of Thanes</strong> (13&ndash;18).</td>
+        <td>Take Undercity zeppelin to Orgrimmar. Pick up all RFC quests in Undercity/Org/TB &mdash; single quest clear = huge XP burst.</td>
+      </tr>
+      <tr>
+        <td><strong>16&ndash;22</strong></td>
+        <td>The Barrens &rarr; Stonetalon Mtns</td>
+        <td><em>New</em> <strong>Ruins of Lordaeron</strong> (15&ndash;20, right by Undercity!) &amp; <strong>Wailing Caverns</strong> (18&ndash;21).</td>
+        <td><strong>Lv 20:</strong> Train baseline <strong>Devouring Plague</strong>! Ruins of Lordaeron is super convenient for Undead and packed with quest XP.</td>
+      </tr>
+      <tr>
+        <td><strong>22&ndash;26</strong></td>
+        <td>Hillsbrad Foothills &rarr; Ashenvale</td>
+        <td><strong>Shadowfang Keep</strong> (22&ndash;25), <strong>BFD</strong> (24&ndash;26, <em>Gravestone Scepter!</em>), <em>new</em> <strong>Excavation Site</strong> (24&ndash;29).</td>
+        <td><span class="badge b-pvp">HOT PVP</span> Hillsbrad Fields &amp; Southshore border are heavy gank zones. Keep <em>PW:S</em> up and prioritize BFD's <em>Blackfathom Villainy</em> quest.</td>
+      </tr>
+      <tr>
+        <td><strong>26&ndash;30</strong></td>
+        <td>Thousand Needles (Freewind &rarr; Shimmering Flats)</td>
+        <td><em>New</em> <strong>City of Dalaran</strong> (28&ndash;33) &amp; <strong>Razorfen Kraul</strong> (29&ndash;31).</td>
+        <td>Shimmering Flats is an XP goldmine. City of Dalaran (Alterac/Hillsbrad border) drops great mid-level caster gear &mdash; do a full quest run.</td>
+      </tr>
+      <tr>
+        <td><strong>30&ndash;34</strong></td>
+        <td>Arathi Highlands &rarr; North STV</td>
+        <td><strong>Scarlet Monastery (GY &amp; Lib)</strong> (32&ndash;35). Unlock <strong>Shadow Word: Death</strong> at Lv 32!</td>
+        <td><span class="badge b-pvp">HOT PVP</span> Nesingwary's Camp in STV is peak EU PvP chaos (18:00&ndash;23:00 CET). Group up or pivot to Desolace / Riverglades if camped.</td>
+      </tr>
+      <tr>
+        <td><strong>34&ndash;38</strong></td>
+        <td>Desolace &rarr; <em>Riverglades</em> &rarr; Dustwallow</td>
+        <td><strong>SM Armory &amp; Cath</strong> (35&ndash;39) &amp; <em>new</em> <strong>The Drowned City</strong> (35&ndash;40).</td>
+        <td>Forever's new <strong>Riverglades</strong> zone fills the old 35&ndash;42 quest gap cleanly. <em>The Drowned City</em> drops killer cloth gear (<em>Robe of the Drowned</em>, <em>Bloodspine Staff</em>).</td>
+      </tr>
+      <tr>
+        <td><strong>38&ndash;42</strong></td>
+        <td>Badlands &rarr; <em>Riverglades</em> &rarr; South STV</td>
+        <td><strong>Lv 40: MOUNT (90&ndash;100g) + DUAL SPEC (50g) + SHADOWFORM!</strong> Clear <strong>RFD</strong> (38&ndash;41), <strong>Uldaman</strong> (40&ndash;43), <em>new</em> <strong>Krol'dok</strong> (40&ndash;45).</td>
+        <td>Huge power spike. Shadowform's 50% mana discount + 60% mount turns you into the hunter in STV. Clear <em>Krol'dok</em> for <em>Shadowlight Athame</em> &amp; <em>Shadecaster's Leggings</em>.</td>
+      </tr>
+      <tr>
+        <td><strong>42&ndash;46</strong></td>
+        <td>Tanaris &rarr; Feralas &rarr; <em>Shen'dralas</em></td>
+        <td><strong>Zul'Farrak</strong> (44&ndash;47, all 6 quests) &amp; finish <em>Krol'dok</em> quests.</td>
+        <td><span class="badge b-pvp">HOT PVP</span> Watch ZF entrance &amp; Tanaris pirates. Feralas (Camp Mojache) and <em>Shen'dralas</em> offer smoother, less-ganked quest chains.</td>
+      </tr>
+      <tr>
+        <td><strong>46&ndash;50</strong></td>
+        <td>Hinterlands &rarr; Searing Gorge &rarr; Azshara</td>
+        <td><strong>Maraudon</strong> (47&ndash;50) &amp; <em>new</em> <strong>Alcaz Prison</strong> (48&ndash;53 &mdash; <em>Tidesong Wand!</em>).</td>
+        <td>Revantusk Village (Hinterlands) has huge Horde-only XP + Jintha'Alor elite chain. <em>Alcaz Prison</em> has awesome caster loot &amp; quests.</td>
+      </tr>
+      <tr>
+        <td><strong>50&ndash;54</strong></td>
+        <td>Un'Goro Crater &rarr; Felwood &rarr; Blasted Lands</td>
+        <td><strong>Lv 50 Priest Class Quest</strong> (Sunken Temple). Clear <strong>Sunken Temple</strong> (51&ndash;54).</td>
+        <td><span class="badge b-pvp">HOT PVP</span> Un'Goro has ~25 quests in one loop. At Lv 51, queue one Alterac Valley for the guaranteed <em>Wand of Biting Cold</em> quest reward.</td>
+      </tr>
+      <tr>
+        <td><strong>54&ndash;58</strong></td>
+        <td>WPL &rarr; Winterspring &rarr; EPL &rarr; <em>Mount Hyjal</em></td>
+        <td><strong>BRD</strong> (54&ndash;58) &amp; <em>new</em> <strong>Blackmaw Hold</strong> (55&ndash;60, Ursolan quest chain).</td>
+        <td>Swap to your <strong>Disc (Penance) Dual Spec</strong> for instant BRD/Blackmaw groups while rolling on Shadow gear (clarify loot rules upfront!).</td>
+      </tr>
+      <tr>
+        <td><strong>58&ndash;60</strong></td>
+        <td>EPL &rarr; Silithus &rarr; <em>Mount Hyjal</em></td>
+        <td><strong>LBRS, UBRS, Scholo, Strat, Dire Maul</strong> &amp; <em>new</em> <strong>Shaper's Terrace</strong> (58&ndash;60, Undercity quests!).</td>
+        <td>Pick up <em>The Dark Crystal</em> (Master Apothecary Faranell in Undercity) &amp; <em>Essence of Seeping Slimes</em> for Shaper's Terrace pre-raid loot.</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- ==================== CHAPTER 3: GEAR PROGRESSION (PART 1) ==================== -->
+<section class="chapter-break">
+  <div class="chapter-header">
+    <h1>Complete Gear Progression (All Slots, Every 2&ndash;5 Levels)</h1>
+    <span class="chapter-num">Chapter III</span>
+  </div>
+
+  <p>
+    Every slot is mapped across <strong>11 tight level brackets</strong> from Level 1 to 60, integrating both classic staples and <strong>WoW Forever 1.60.2 dungeon drops</strong>. Every item is tagged:
+    <span class="badge b-guar">Guaranteed</span> (quest reward, vendor, or crafted),
+    <span class="badge b-drop">Drop</span> (dungeon boss or rare), or
+    <span class="badge b-ah">AH</span> (Auction House BoE / crafted item).
+  </p>
+
+  <h2>Wand Progression Priority (Lv 5 &rarr; 60) &mdash; Never Fall Behind</h2>
+  <table>
+    <thead>
+      <tr>
+        <th style="width:10%">Level</th>
+        <th style="width:27%">Wand Name</th>
+        <th style="width:14%">Type</th>
+        <th style="width:49%">How to Get It</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>5</strong></td><td><strong>Lesser Magic Wand</strong> (11.3 DPS)</td><td><span class="badge b-ah">AH</span> / Craft</td><td>Enchanting (10). Buy on AH (10&ndash;30s) or mail from Hunter. Doubles early kill speed.</td></tr>
+      <tr><td><strong>13</strong></td><td><strong>Greater Magic Wand</strong> (17.5 DPS)</td><td><span class="badge b-ah">AH</span> / Craft</td><td>Enchanting (50). Buy on AH (50s&ndash;1g). Carries you effortlessly to level 22.</td></tr>
+      <tr><td><strong>18&ndash;21</strong></td><td><strong>Cookie's Stirring Rod</strong> / <strong>Firebelcher</strong></td><td><span class="badge b-ah">AH</span></td><td>Optional bridge if delaying BFD; cheap green AH wand (21&ndash;25 DPS).</td></tr>
+      <tr><td><strong>22&ndash;34</strong></td><td><strong>Gravestone Scepter</strong> (29.0 DPS)</td><td><span class="badge b-guar">Guaranteed</span></td><td>Quest <em>Blackfathom Villainy</em> (Blackfathom Deeps &mdash; kill Twilight Lord Kelris). Mandatory!</td></tr>
+      <tr><td><strong>34&ndash;40</strong></td><td><strong>Blackbone Wand</strong> / <strong>Dancing Flame</strong></td><td><span class="badge b-guar">Guaranteed</span> / <span class="badge b-ah">AH</span></td><td><em>Blackbone Wand</em> (Vendor in Undercity/Org, ~2.5g) or green AH wand <em>of Shadow Wrath</em>.</td></tr>
+      <tr><td><strong>40&ndash;47</strong></td><td><strong>Wand of Shadow Wrath</strong> / <strong>Noxious Shooter</strong></td><td><span class="badge b-ah">AH</span> / <span class="badge b-drop">Drop</span></td><td>Post-40 Shadowform prioritizes +Shadow Damage over raw wand DPS.</td></tr>
+      <tr><td><strong>48&ndash;53</strong></td><td><strong>Tidesong Wand</strong> / <strong>Wand of Biting Cold</strong></td><td><span class="badge b-drop">Drop</span> / <span class="badge b-guar">Guaranteed</span></td><td><em>Tidesong Wand</em> (<strong>Alcaz Prison</strong>, new Forever dungeon!) or <em>Wand of Biting Cold</em> (AV quest at Lv 51).</td></tr>
+      <tr><td><strong>54&ndash;58</strong></td><td><strong>Bonecreeper Stylus</strong> (+11 SpDmg)</td><td><span class="badge b-drop">Drop</span></td><td>Scholomance (Darkmaster Gandling). Great pre-raid caster wand.</td></tr>
+      <tr><td><strong>58&ndash;60</strong></td><td><strong>Skul's Ghastly Touch</strong> (+14 Shadow)</td><td><span class="badge b-drop">Drop</span></td><td>Stratholme Live (Rare boss Skul). Pre-raid BiS Shadow PvP/PvE wand!</td></tr>
+    </tbody>
+  </table>
+
+  <!-- BRACKET 1-10 -->
+  <div class="gear-bracket-title">Bracket 1: Levels 1&ndash;10 (Tirisfal Glades &amp; Brill) <span>Focus: Lesser Magic Wand + Basic Cloth</span></div>
+  <table class="gear-table">
+    <thead><tr><th class="slot-col">Slot</th><th class="item-col">Ideal Item</th><th class="src-col">Source</th><th>How to Obtain</th></tr></thead>
+    <tbody>
+      <tr><td class="slot-col">Weapon</td><td class="item-col">Worn Staff &rarr; Short Staff</td><td class="src-col"><span class="badge b-guar">Guaranteed</span></td><td>Starting staff &rarr; Tirisfal quest rewards (<em>The Haunted Mills</em> / <em>Doom Weed</em>).</td></tr>
+      <tr><td class="slot-col">Wand</td><td class="item-col">Lesser Magic Wand (Lv 5)</td><td class="src-col"><span class="badge b-ah">AH</span></td><td>Buy from AH or mail from your Hunter alt. Biggest upgrade in 1&ndash;15.</td></tr>
+      <tr><td class="slot-col">Chest</td><td class="item-col">Apprentice's Robe &rarr; Simple Linen Robe</td><td class="src-col"><span class="badge b-guar">Guaranteed</span></td><td>Quest <em>Rattling the Rattlecages</em> / Tailoring (Linen).</td></tr>
+      <tr><td class="slot-col">Wrist / Hands</td><td class="item-col">Linen Bracers / Heavy Linen Gloves</td><td class="src-col"><span class="badge b-guar">Guaranteed</span></td><td>Tirisfal quests (<em>At War With The Scarlet Crusade</em>) or Tailoring.</td></tr>
+      <tr><td class="slot-col">Waist / Legs / Feet</td><td class="item-col">Stitcher's / Linen Pants &amp; Boots</td><td class="src-col"><span class="badge b-guar">Guaranteed</span></td><td>Brill quests (<em>A Putrid Task</em>, <em>Fields of Grief</em>, <em>Gordo's Task</em>).</td></tr>
+      <tr><td class="slot-col">Back</td><td class="item-col">Linen Cloak (+1 Spirit)</td><td class="src-col"><span class="badge b-guar">Guaranteed</span></td><td>Quest <em>The Chill of Death</em> (Brill) or Tailoring.</td></tr>
+      <tr><td class="slot-col">Head / Neck / Shoulders / Rings / Trinkets</td><td class="item-col">Empty until Lv 14&ndash;20</td><td class="src-col">&mdash;</td><td>Save silver for core spells &amp; Lv 13 Greater Magic Wand.</td></tr>
+    </tbody>
+  </table>
+
+  <!-- BRACKET 11-15 -->
+  <div class="gear-bracket-title">Bracket 2: Levels 11&ndash;15 (Silverpine, Barrens, RFC &amp; Hall of Thanes) <span>Focus: Greater Magic Wand + Spirit/Int</span></div>
+  <table class="gear-table">
+    <thead><tr><th class="slot-col">Slot</th><th class="item-col">Ideal Item</th><th class="src-col">Source</th><th>How to Obtain</th></tr></thead>
+    <tbody>
+      <tr><td class="slot-col">Weapon</td><td class="item-col">Staff of Orgrimmar / Owl Staff</td><td class="src-col"><span class="badge b-guar">Guaranteed</span></td><td><em>Testing an Enemy's Strength</em> / Barrens quests, or cheap green <em>of the Owl</em> staff on AH.</td></tr>
+      <tr><td class="slot-col">Wand</td><td class="item-col">Greater Magic Wand (Lv 13)</td><td class="src-col"><span class="badge b-ah">AH</span></td><td>Enchanting (50) or AH (~50s&ndash;1g). Mandatory at level 13.</td></tr>
+      <tr><td class="slot-col">Chest</td><td class="item-col">Cursed Felblade Robe / Robes of Argus</td><td class="src-col"><span class="badge b-drop">Drop</span></td><td>Ragefire Chasm (Taragaman / Jergosh) or Quest <em>Hidden Enemies</em> (Thrall, Orgrimmar).</td></tr>
+      <tr><td class="slot-col">Back</td><td class="item-col">Battle Healer's Cloak / Mantle of Second War</td><td class="src-col"><span class="badge b-guar">Guaranteed</span></td><td>Quest <em>Searching for the Lost Satchel</em> (RFC) or Silverpine questline.</td></tr>
+      <tr><td class="slot-col">Wrist</td><td class="item-col">Cuffs of Blackflame / Bracers of the Owl</td><td class="src-col"><span class="badge b-ah">AH</span></td><td>Green AH bracers (<em>of the Owl</em> = Int/Spirit) for 15&ndash;30s.</td></tr>
+      <tr><td class="slot-col">Hands</td><td class="item-col">Gloves of the Moon / Woolen Gloves</td><td class="src-col"><span class="badge b-guar">Guaranteed</span></td><td>Quest <em>Slaying the Beast</em> (RFC) or <em>Hall of Thanes</em> quest reward.</td></tr>
+      <tr><td class="slot-col">Waist</td><td class="item-col">Sash of the Burning Heart</td><td class="src-col"><span class="badge b-drop">Drop</span></td><td>Ragefire Chasm (Bazzalan / Taragaman) or AH <em>of the Owl</em>.</td></tr>
+      <tr><td class="slot-col">Legs</td><td class="item-col">Featherbead Pants / Woolen Pants</td><td class="src-col"><span class="badge b-guar">Guaranteed</span></td><td>Quest <em>The Power to Destroy...</em> (Undercity &rarr; RFC).</td></tr>
+      <tr><td class="slot-col">Feet</td><td class="item-col">Soft-Soled Linen Boots</td><td class="src-col"><span class="badge b-guar">Guaranteed</span></td><td>Tailoring or Silverpine quests (<em>Ivar the Foul</em>).</td></tr>
+      <tr><td class="slot-col">Ring 1</td><td class="item-col">Blood Ring / Ring of Spirit</td><td class="src-col"><span class="badge b-ah">AH</span></td><td>Cheap AH <em>of Spirit / Owl</em> ring (Lv 14+).</td></tr>
+    </tbody>
+  </table>
+
+  <!-- BRACKET 16-20 -->
+  <div class="gear-bracket-title">Bracket 3: Levels 16&ndash;20 (Barrens, Ruins of Lordaeron &amp; Wailing Caverns) <span>Focus: Crescent Staff + Early Blues</span></div>
+  <table class="gear-table">
+    <thead><tr><th class="slot-col">Slot</th><th class="item-col">Ideal Item</th><th class="src-col">Source</th><th>How to Obtain</th></tr></thead>
+    <tbody>
+      <tr><td class="slot-col">Weapon</td><td class="item-col">Crescent Staff (+7 Sta, +7 Int, +7 Spi)</td><td class="src-col"><span class="badge b-guar">Guaranteed</span></td><td>Quest <em>Leaders of the Fang</em> (Wailing Caverns). Amazing all-around leveling staff!</td></tr>
+      <tr><td class="slot-col">Wand</td><td class="item-col">Greater Magic Wand</td><td class="src-col"><span class="badge b-ah">AH</span></td><td>Still outperforms almost everything until BFD at Lv 22.</td></tr>
+      <tr><td class="slot-col">Head</td><td class="item-col">Green Tinted Goggles / Owl Cloth Helm</td><td class="src-col"><span class="badge b-ah">AH</span></td><td>Engineering craft or AH green cloth helm (<em>of the Owl</em>) starting at Lv 20.</td></tr>
+      <tr><td class="slot-col">Neck</td><td class="item-col">Spikedail Choker / Thick Bronze Necklace</td><td class="src-col"><span class="badge b-drop">Drop</span> / <span class="badge b-ah">AH</span></td><td>Wailing Caverns / Ruins of Lordaeron drops or AH green <em>of the Owl</em>.</td></tr>
+      <tr><td class="slot-col">Shoulders</td><td class="item-col">Talbar Mantle (+4 Int, +5 Spi)</td><td class="src-col"><span class="badge b-guar">Guaranteed</span></td><td>Quest <em>The Glowing Shard</em> (drops off Mutanus in Wailing Caverns).</td></tr>
+      <tr><td class="slot-col">Back</td><td class="item-col">Sporid Cape / Cloak of the Owl</td><td class="src-col"><span class="badge b-drop">Drop</span> / <span class="badge b-ah">AH</span></td><td>Wailing Caverns (Lord Cobrahn/trash) or AH.</td></tr>
+      <tr><td class="slot-col">Chest</td><td class="item-col">Robe of the Moccasin (+7 Sta, +7 Spi)</td><td class="src-col"><span class="badge b-drop">Drop</span></td><td>Wailing Caverns (Skum) or <em>Ruins of Lordaeron</em> caster robe drop.</td></tr>
+      <tr><td class="slot-col">Wrist</td><td class="item-col">Crystalline Cuffs (+3 Int, +3 Spi)</td><td class="src-col"><span class="badge b-drop">Drop</span></td><td>Wailing Caverns (Lady Anacondra) or AH <em>of the Owl</em>.</td></tr>
+      <tr><td class="slot-col">Hands</td><td class="item-col">Serpent Gloves / Gloves of the Fang</td><td class="src-col"><span class="badge b-guar">Guaranteed</span></td><td>Barrens quests (<em>Serena Bloodfeather</em> / <em>Deviate Eradication</em>).</td></tr>
+      <tr><td class="slot-col">Waist</td><td class="item-col">Keller's Girdle (+3 Int, +4 Spi)</td><td class="src-col"><span class="badge b-ah">AH</span></td><td>World drop BoE (Lv 18), usually very cheap on AH.</td></tr>
+      <tr><td class="slot-col">Legs</td><td class="item-col">Darkweave Breeches / Heavy Woolen Pants</td><td class="src-col"><span class="badge b-guar">Guaranteed</span></td><td>Quest <em>Smart Drinks</em> (WC) or Barrens <em>Counterattack!</em></td></tr>
+      <tr><td class="slot-col">Feet</td><td class="item-col">Spidersilk Boots (Lv 20, +4 Sta/+4 Int/+7 Spi)</td><td class="src-col"><span class="badge b-ah">AH</span></td><td>Tailoring (125) BoE craft. Cheap and lasts 10+ levels!</td></tr>
+      <tr><td class="slot-col">Ring 1 &amp; 2</td><td class="item-col">Seal of Sylvanas (Lv 18) + AH Owl Ring</td><td class="src-col"><span class="badge b-guar">Guaranteed</span></td><td><em>Seal of Sylvanas</em> from <em>Arugal Must Die</em> (SFK at 20+); Ring 2 from AH.</td></tr>
+      <tr><td class="slot-col">Trinkets</td><td class="item-col">Insignia of the Horde (PvP Trinket!)</td><td class="src-col"><span class="badge b-guar">Guaranteed</span></td><td>Rank 2 PvP vendor (Orgrimmar Hall of Legends) &mdash; mandatory on EU PvP!</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- ==================== CHAPTER 3 (CONT.): GEAR BRACKETS 4–11 ==================== -->
+<section class="chapter-break">
+  <!-- BRACKET 4: 21-25 -->
+  <div class="gear-bracket-title">Bracket 4: Levels 21&ndash;25 (Hillsbrad, SFK, BFD &amp; Excavation Site) <span>Focus: Gravestone Scepter + Arugal Set</span></div>
+  <table class="gear-table">
+    <thead><tr><th class="slot-col">Slot</th><th class="item-col">Ideal Item</th><th class="src-col">Source</th><th>How to Obtain</th></tr></thead>
+    <tbody>
+      <tr><td class="slot-col">Weapon</td><td class="item-col">Rod of the Sleepwalker (+10 Int, +10 Spi)</td><td class="src-col"><span class="badge b-drop">Drop</span></td><td>Blackfathom Deeps (Twilight Lord Kelris) &mdash; massive upgrade over Crescent Staff.</td></tr>
+      <tr><td class="slot-col">Wand</td><td class="item-col">Gravestone Scepter (29.0 DPS!)</td><td class="src-col"><span class="badge b-guar">Guaranteed</span></td><td>Quest <em>Blackfathom Villainy</em> (BFD). Mandatory &mdash; lasts 12+ levels!</td></tr>
+      <tr><td class="slot-col">Head</td><td class="item-col">Azure Silk Hood / Green Tinted Goggles</td><td class="src-col"><span class="badge b-ah">AH</span></td><td>Tailoring (145) BoE craft or AH green <em>of the Owl / Eagle</em>.</td></tr>
+      <tr><td class="slot-col">Neck</td><td class="item-col">Pendant of the Agate Shield / Owl Neck</td><td class="src-col"><span class="badge b-ah">AH</span></td><td>AH green <em>of the Owl / Eagle</em> or Jewelcrafting/World BoE.</td></tr>
+      <tr><td class="slot-col">Shoulders</td><td class="item-col">Feline Mantle (+3 Int, +10 Spi)</td><td class="src-col"><span class="badge b-drop">Drop</span></td><td>Shadowfang Keep (Wolf Master Nandos) &mdash; insane Spirit for Spirit Tap!</td></tr>
+      <tr><td class="slot-col">Back</td><td class="item-col">Azure Silk Cloak / Caretaker's Cape</td><td class="src-col"><span class="badge b-ah">AH</span> / <span class="badge b-drop">Drop</span></td><td>Tailoring BoE or SFK / Hillsbrad quest rewards.</td></tr>
+      <tr><td class="slot-col">Chest</td><td class="item-col">Robes of Arugal (+3 Sta, +9 Int, +10 Spi)</td><td class="src-col"><span class="badge b-drop">Drop</span></td><td>Shadowfang Keep (Archmage Arugal). Iconic leveling robe!</td></tr>
+      <tr><td class="slot-col">Wrist</td><td class="item-col">Banshee's Bracers / Phoenix Bindings</td><td class="src-col"><span class="badge b-ah">AH</span></td><td>AH green <em>of the Owl / Shadow Wrath</em> or Tailoring.</td></tr>
+      <tr><td class="slot-col">Hands</td><td class="item-col">Hands of Darkness (+9 Shadow Dmg, Lv 24)</td><td class="src-col"><span class="badge b-ah">AH</span></td><td>Tailoring (145) BoE craft. Cheap &amp; amazing early Shadow damage!</td></tr>
+      <tr><td class="slot-col">Waist</td><td class="item-col">Belt of Arugal (+3 Sta, +5 Int, +5 Spi)</td><td class="src-col"><span class="badge b-drop">Drop</span></td><td>Shadowfang Keep (Archmage Arugal) or <em>Excavation Site</em> belt.</td></tr>
+      <tr><td class="slot-col">Legs</td><td class="item-col">Brambleweed Leggings / Gaze Dreamer Pants</td><td class="src-col"><span class="badge b-drop">Drop</span> / <span class="badge b-ah">AH</span></td><td>BFD (Ghamoo-ra / Baron Aquanis) or Tailoring <em>Azure Silk Pants</em>.</td></tr>
+      <tr><td class="slot-col">Feet</td><td class="item-col">Spidersilk Boots (keep!)</td><td class="src-col"><span class="badge b-ah">AH</span></td><td>Still BiS until late 20s / 30s.</td></tr>
+      <tr><td class="slot-col">Ring 1 &amp; 2</td><td class="item-col">Deep Fathom Ring + Lorekeeper's Ring (WSG)</td><td class="src-col"><span class="badge b-guar">Guaranteed</span></td><td><em>Deep Fathom Ring</em> (BFD quest <em>Allegiance to the Old Gods</em>); <em>Lorekeeper's</em> (WSG Honored Lv 28).</td></tr>
+      <tr><td class="slot-col">Trinkets</td><td class="item-col">Insignia of the Horde + Nifty Stopwatch (later)</td><td class="src-col"><span class="badge b-guar">Guaranteed</span></td><td>Keep PvP trinket equipped; second slot fills in 30s (<em>Carrot on a Stick</em> / <em>Rune of Perfection</em>).</td></tr>
+    </tbody>
+  </table>
+
+  <!-- BRACKET 5: 26-30 -->
+  <div class="gear-bracket-title">Bracket 5: Levels 26&ndash;30 (Thousand Needles, RFK &amp; City of Dalaran) <span>Focus: RFK Blues + City of Dalaran Loot</span></div>
+  <table class="gear-table">
+    <thead><tr><th class="slot-col">Slot</th><th class="item-col">Ideal Item</th><th class="src-col">Source</th><th>How to Obtain</th></tr></thead>
+    <tbody>
+      <tr><td class="slot-col">Weapon</td><td class="item-col">Corpsemaker alt: Staff of the Friar / Rod of Sleepwalker</td><td class="src-col"><span class="badge b-drop">Drop</span></td><td>Keep <em>Rod of the Sleepwalker</em> or upgrade via <em>City of Dalaran</em> (28&ndash;33) caster staff.</td></tr>
+      <tr><td class="slot-col">Wand</td><td class="item-col">Gravestone Scepter</td><td class="src-col"><span class="badge b-guar">Guaranteed</span></td><td>Still undefeated at 26&ndash;30.</td></tr>
+      <tr><td class="slot-col">Head</td><td class="item-col">Shadow Hood / Silk Headband of the Owl</td><td class="src-col"><span class="badge b-ah">AH</span> / <span class="badge b-drop">Drop</span></td><td><em>City of Dalaran</em> cloth hood drop or AH <em>of the Owl / Eagle</em>.</td></tr>
+      <tr><td class="slot-col">Neck</td><td class="item-col">Glowing Lizardscale Cloak / Triune Amulet</td><td class="src-col"><span class="badge b-ah">AH</span></td><td>AH green <em>of the Owl / Eagle</em> (Lv 27&ndash;30) or WSG <em>Scout's Medallion</em>.</td></tr>
+      <tr><td class="slot-col">Shoulders</td><td class="item-col">Mantle of Thieves / Feline Mantle (keep)</td><td class="src-col"><span class="badge b-drop">Drop</span></td><td><em>Feline Mantle</em> (+10 Spi) stays great until SM Library's <em>Berylline Pads</em> or <em>Shadoweave Shoulders</em>.</td></tr>
+      <tr><td class="slot-col">Back</td><td class="item-col">Glowing Lizardscale Cloak (+6 Spi)</td><td class="src-col"><span class="badge b-drop">Drop</span></td><td>Thousand Needles / RFK or AH <em>of the Owl</em>.</td></tr>
+      <tr><td class="slot-col">Chest</td><td class="item-col">Robes of Arugal / Robes of the Lich (RFK)</td><td class="src-col"><span class="badge b-drop">Drop</span></td><td>Keep <em>Robes of Arugal</em> until SM/Shadoweave.</td></tr>
+      <tr><td class="slot-col">Wrist</td><td class="item-col">Crystalline Cuffs &rarr; Bracers of the Owl (Lv 28)</td><td class="src-col"><span class="badge b-ah">AH</span></td><td>Cheap AH upgrade or <em>City of Dalaran</em> caster bracers.</td></tr>
+      <tr><td class="slot-col">Hands</td><td class="item-col">Hands of Darkness / Magefist Gloves</td><td class="src-col"><span class="badge b-ah">AH</span></td><td>Keep <em>Hands of Darkness</em> (+9 Shadow) or snipe BoE <em>Magefist Gloves</em>.</td></tr>
+      <tr><td class="slot-col">Waist</td><td class="item-col">Deathspeaker Sash / Belt of Arugal</td><td class="src-col"><span class="badge b-drop">Drop</span></td><td>RFK (Death Speaker Jargba) or keep <em>Belt of Arugal</em>.</td></tr>
+      <tr><td class="slot-col">Legs</td><td class="item-col">Necromancer's Leggings (+10 Int, +10 Spi)</td><td class="src-col"><span class="badge b-drop">Drop</span></td><td>Razorfen Kraul (Charlga Razorflank). Huge caster pants upgrade!</td></tr>
+      <tr><td class="slot-col">Feet</td><td class="item-col">Spidersilk Boots / Crimson Silk Boots</td><td class="src-col"><span class="badge b-ah">AH</span></td><td>Tailoring BoE or Thousand Needles quest boots.</td></tr>
+      <tr><td class="slot-col">Ring 1 &amp; 2</td><td class="item-col">Deep Fathom Ring + Lorekeeper's Ring (Lv 28)</td><td class="src-col"><span class="badge b-guar">Guaranteed</span></td><td>WSG Honored vendor (<em>Lorekeeper's Ring</em> +Spell Dmg/Int/Mana) or AH <em>of the Owl</em>.</td></tr>
+      <tr><td class="slot-col">Trinkets</td><td class="item-col">Insignia of the Horde + Rune of Perfection (Lv 29)</td><td class="src-col"><span class="badge b-guar">Guaranteed</span></td><td><em>Rune of Perfection</em> (WSG Revered) or wait for Lv 35+ quest trinkets.</td></tr>
+    </tbody>
+  </table>
+
+  <!-- BRACKET 6: 31-35 -->
+  <div class="gear-bracket-title">Bracket 6: Levels 31&ndash;35 (Arathi, STV North, SM GY/Lib) <span>Focus: Hypnotic Blade + SM Caster Loot</span></div>
+  <table class="gear-table">
+    <thead><tr><th class="slot-col">Slot</th><th class="item-col">Ideal Item</th><th class="src-col">Source</th><th>How to Obtain</th></tr></thead>
+    <tbody>
+      <tr><td class="slot-col">Weapon + OH</td><td class="item-col">Hypnotic Blade (+9 SpDmg) + Orb of Lorica</td><td class="src-col"><span class="badge b-drop">Drop</span> / <span class="badge b-guar">Guaranteed</span></td><td><em>Hypnotic Blade</em> (SM Library &mdash; Arcanist Doan) + <em>Orb of Lorica</em> (or <em>Illusionary Rod</em> from Doan).</td></tr>
+      <tr><td class="slot-col">Wand</td><td class="item-col">Gravestone Scepter &rarr; Blackbone Wand (Lv 34)</td><td class="src-col"><span class="badge b-guar">Guaranteed</span></td><td><em>Blackbone Wand</em> sold by Wand Vendors in Undercity/Orgrimmar (~2.5g).</td></tr>
+      <tr><td class="slot-col">Head</td><td class="item-col">Shadoweave Mask (Lv 38 soon) / Owl Helm</td><td class="src-col"><span class="badge b-ah">AH</span></td><td>Green AH cloth helm (<em>of the Owl / Eagle</em>) until SM Cath at 36.</td></tr>
+      <tr><td class="slot-col">Neck</td><td class="item-col">Triune Amulet (+7 Sta, +7 Int, +7 Spi)</td><td class="src-col"><span class="badge b-drop">Drop</span></td><td>SM Cathedral (High Inquisitor Whitemane) or AH <em>of the Eagle</em>.</td></tr>
+      <tr><td class="slot-col">Shoulders</td><td class="item-col">Mantle of Doan (+6 Int, +7 Spi)</td><td class="src-col"><span class="badge b-drop">Drop</span></td><td>SM Library (Arcanist Doan) &mdash; great caster shoulders.</td></tr>
+      <tr><td class="slot-col">Back</td><td class="item-col">Icy Cloak / Cloak of the Owl</td><td class="src-col"><span class="badge b-ah">AH</span></td><td>Tailoring BoE or AH green (<em>of the Owl / Eagle</em>).</td></tr>
+      <tr><td class="slot-col">Chest</td><td class="item-col">Robe of Doan (+10 Int, +10 Spi)</td><td class="src-col"><span class="badge b-drop">Drop</span></td><td>SM Library (Arcanist Doan) &mdash; upgrades <em>Robes of Arugal</em>.</td></tr>
+      <tr><td class="slot-col">Wrist</td><td class="item-col">Black Mageweave / Owl Bracers</td><td class="src-col"><span class="badge b-ah">AH</span></td><td>AH <em>of the Owl / Shadow Wrath</em>.</td></tr>
+      <tr><td class="slot-col">Hands</td><td class="item-col">Hands of Darkness / Black Mageweave Gloves</td><td class="src-col"><span class="badge b-ah">AH</span></td><td>Keep <em>Hands of Darkness</em> (+9 Shadow) until <em>Shadoweave Gloves</em> at 37.</td></tr>
+      <tr><td class="slot-col">Waist</td><td class="item-col">Deathmage Sash (+10 Int, +6 Spi)</td><td class="src-col"><span class="badge b-drop">Drop</span></td><td>SM Graveyard (Bloodmage Thalnos) or AH <em>of the Owl</em>.</td></tr>
+      <tr><td class="slot-col">Legs</td><td class="item-col">Necromancer's Leggings / Shadoweave Pants (Lv 35)</td><td class="src-col"><span class="badge b-ah">AH</span></td><td><strong>Shadoweave Pants (+14 Shadow Dmg, Lv 35)</strong> &mdash; Tailoring BoE! Grab at 35!</td></tr>
+      <tr><td class="slot-col">Feet</td><td class="item-col">Boots of the Enchanter (+7 Int, +7 Spi)</td><td class="src-col"><span class="badge b-drop">Drop</span></td><td>SM Library (Arcanist Doan) or Desolace quest boots.</td></tr>
+      <tr><td class="slot-col">Ring 1 &amp; 2</td><td class="item-col">Lorekeeper's Ring + Deadman's Hand (SM Lib)</td><td class="src-col"><span class="badge b-drop">Drop</span></td><td><em>Deadman's Hand</em> (SM Library &mdash; Arcanist Doan) is an insane PvP ring (freezes attackers!).</td></tr>
+      <tr><td class="slot-col">Trinkets</td><td class="item-col">Insignia of the Horde + Nifty Stopwatch (Lv 35)</td><td class="src-col"><span class="badge b-guar">Guaranteed</span></td><td><em>Nifty Stopwatch</em> (Badlands quest <em>This Is Going to Be Hard</em>) &mdash; sprint burst for EU PvP!</td></tr>
+    </tbody>
+  </table>
+
+  <!-- BRACKET 7: 36-40 -->
+  <div class="gear-bracket-title">Bracket 7: Levels 36&ndash;40 (SM Cath, The Drowned City &amp; RFD) <span>Shadowform + Dual Spec Power Spike!</span></div>
+  <table class="gear-table">
+    <thead><tr><th class="slot-col">Slot</th><th class="item-col">Ideal Item</th><th class="src-col">Source</th><th>How to Obtain</th></tr></thead>
+    <tbody>
+      <tr><td class="slot-col">Weapon</td><td class="item-col">Bloodspine Staff / Hand of Righteousness</td><td class="src-col"><span class="badge b-drop">Drop</span></td><td><em>Bloodspine Staff</em> (<strong>The Drowned City</strong> &mdash; Forever 1.60!) or <em>Hand of Righteousness</em> (SM Cath) + <em>Prophetic Cane</em>.</td></tr>
+      <tr><td class="slot-col">Wand</td><td class="item-col">Blackbone Wand / Wand of Shadow Wrath</td><td class="src-col"><span class="badge b-ah">AH</span></td><td>Start prioritizing +Shadow Spell Damage on wands once Shadowform unlocks at 40.</td></tr>
+      <tr><td class="slot-col">Head</td><td class="item-col">Whitemane's Chapeau (+14 Int, +14 Spi, +7 Sta)</td><td class="src-col"><span class="badge b-drop">Drop</span></td><td>SM Cathedral (High Inquisitor Whitemane) &mdash; also BiS for your Lv 40 Healer Dual Spec!</td></tr>
+      <tr><td class="slot-col">Neck</td><td class="item-col">Triune Amulet / Necklace of Calisea</td><td class="src-col"><span class="badge b-drop">Drop</span> / <span class="badge b-guar">Guaranteed</span></td><td>SM Cathedral (Whitemane) or Quest <em>Into The Scarlet Monastery</em> (Undercity).</td></tr>
+      <tr><td class="slot-col">Shoulders</td><td class="item-col">Shadoweave Shoulders (+17 Shadow Dmg, Lv 39)</td><td class="src-col"><span class="badge b-ah">AH</span></td><td>Tailoring BoE craft &mdash; huge Shadowform DPS jump!</td></tr>
+      <tr><td class="slot-col">Back</td><td class="item-col">Priestess Cloak / Waterlogged Burial Shroud</td><td class="src-col"><span class="badge b-drop">Drop</span></td><td><strong>The Drowned City</strong> (new Forever 35&ndash;40 dungeon!) or <em>Whiteout Cloak</em>.</td></tr>
+      <tr><td class="slot-col">Chest</td><td class="item-col">Robe of the Drowned / Robes of the Lich (RFD)</td><td class="src-col"><span class="badge b-drop">Drop</span></td><td><strong>The Drowned City</strong> (<em>Robe of the Drowned</em>) or RFD (Amnennar) or <em>Shadoweave Robe</em> (Lv 38, +21 Shadow, AH).</td></tr>
+      <tr><td class="slot-col">Wrist</td><td class="item-col">Bracers of Shadow Wrath / Silk Bracers</td><td class="src-col"><span class="badge b-ah">AH</span></td><td>AH green <em>of Shadow Wrath</em> (+9&ndash;12 Shadow) or <em>of the Eagle</em> for PvP Stamina.</td></tr>
+      <tr><td class="slot-col">Hands</td><td class="item-col">Ritual-Binder's Gloves / Dreamweave Gloves (40)</td><td class="src-col"><span class="badge b-drop">Drop</span> / <span class="badge b-ah">AH</span></td><td><em>Ritual-Binder's Gloves</em> (<strong>The Drowned City</strong>) or <strong>Dreamweave Gloves</strong> (Lv 40 Tailoring, +18 SpDmg/Heal!).</td></tr>
+      <tr><td class="slot-col">Waist</td><td class="item-col">Briny Sash / Highland Cloth Belt (AB)</td><td class="src-col"><span class="badge b-drop">Drop</span> / <span class="badge b-guar">Guaranteed</span></td><td><em>Briny Sash</em> (<strong>The Drowned City</strong>) or Arathi Basin Honored belt at Lv 38.</td></tr>
+      <tr><td class="slot-col">Legs</td><td class="item-col">Shadoweave Pants (+14 Shadow) / Necropulse</td><td class="src-col"><span class="badge b-ah">AH</span> / <span class="badge b-drop">Drop</span></td><td>Keep <em>Shadoweave Pants</em> or grab RFD caster leggings.</td></tr>
+      <tr><td class="slot-col">Feet</td><td class="item-col">Highland Cloth Boots (AB) / Shadoweave Boots</td><td class="src-col"><span class="badge b-guar">Guaranteed</span> / <span class="badge b-ah">AH</span></td><td>Arathi Basin Honored boots (38) or <em>Shadoweave Boots</em> (Lv 39, +14 Shadow, AH).</td></tr>
+      <tr><td class="slot-col">Ring 1 &amp; 2</td><td class="item-col">Deadman's Hand + Knucklebone Ring</td><td class="src-col"><span class="badge b-drop">Drop</span></td><td><em>Knucklebone Ring</em> (<strong>The Drowned City</strong>) + <em>Deadman's Hand</em> (SM Lib) or <em>Advisor's Ring</em> (WSG 38).</td></tr>
+      <tr><td class="slot-col">Trinkets</td><td class="item-col">Insignia of the Horde + Nifty Stopwatch</td><td class="src-col"><span class="badge b-guar">Guaranteed</span></td><td>Core EU PvP combo; swap Stopwatch for <em>Carrot on a Stick</em> (ZF 44) while riding.</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="chapter-break">
+  <!-- BRACKET 8: 41-45 -->
+  <div class="gear-bracket-title">Bracket 8: Levels 41&ndash;45 (Krol'dok, Uldaman, Tanaris &amp; ZF) <span>Focus: Dreamweave + Krol'dok Shadow Loot</span></div>
+  <table class="gear-table">
+    <thead><tr><th class="slot-col">Slot</th><th class="item-col">Ideal Item</th><th class="src-col">Source</th><th>How to Obtain</th></tr></thead>
+    <tbody>
+      <tr><td class="slot-col">Weapon + OH</td><td class="item-col">Shadowlight Athame + Overflowing Mug / Gloom Reaper</td><td class="src-col"><span class="badge b-drop">Drop</span></td><td><em>Shadowlight Athame</em> (<strong>Krol'dok</strong>, new Forever 40&ndash;45 dungeon!) or <em>Zum'rah's Vexing Cane</em> (ZF).</td></tr>
+      <tr><td class="slot-col">Wand</td><td class="item-col">Wand of Shadow Wrath (Lv 42&ndash;45)</td><td class="src-col"><span class="badge b-ah">AH</span></td><td>AH green <em>of Shadow Wrath</em> (+10&ndash;13 Shadow Damage).</td></tr>
+      <tr><td class="slot-col">Head</td><td class="item-col">Dreamweave Circlet (Lv 45) / Bad Mojo Mask (ZF)</td><td class="src-col"><span class="badge b-ah">AH</span> / <span class="badge b-drop">Drop</span></td><td><strong>Dreamweave Circlet</strong> (Tailoring BoE, +21 SpDmg/Heal, +12 Int, +10 Spi) &mdash; insane for BOTH specs!</td></tr>
+      <tr><td class="slot-col">Neck</td><td class="item-col">Chain of the Corruptor / Gemshard Heart</td><td class="src-col"><span class="badge b-drop">Drop</span></td><td><em>Chain of the Corruptor</em> (<strong>Krol'dok</strong>) or Maraudon/Uldaman caster neck.</td></tr>
+      <tr><td class="slot-col">Shoulders</td><td class="item-col">Shadoweave Shoulders (+17 Shadow)</td><td class="src-col"><span class="badge b-ah">AH</span></td><td>Still BiS for Shadow DPS through the mid-40s!</td></tr>
+      <tr><td class="slot-col">Back</td><td class="item-col">Sprightring Cloak / Cloak of the Eagle</td><td class="src-col"><span class="badge b-drop">Drop</span> / <span class="badge b-ah">AH</span></td><td>Uldaman / ZF caster cloak or AH <em>of Shadow Wrath / Eagle</em>.</td></tr>
+      <tr><td class="slot-col">Chest</td><td class="item-col">Dreamweave Vest (+18 SpDmg/Heal, +9 Int, +14 Spi)</td><td class="src-col"><span class="badge b-ah">AH</span></td><td>Tailoring BoE (Lv 40). Unbeatable all-purpose chest for Shadow + Healer Dual Spec!</td></tr>
+      <tr><td class="slot-col">Wrist</td><td class="item-col">Galgann's Fireblaster / Shadow Wrath Bracers</td><td class="src-col"><span class="badge b-ah">AH</span></td><td>AH green <em>of Shadow Wrath</em> (+11&ndash;14 Shadow).</td></tr>
+      <tr><td class="slot-col">Hands</td><td class="item-col">Dreamweave Gloves (+18 SpDmg/Heal)</td><td class="src-col"><span class="badge b-ah">AH</span></td><td>Tailoring BoE (Lv 40). Keep until BRD <em>Hands of Power</em>!</td></tr>
+      <tr><td class="slot-col">Waist</td><td class="item-col">Sash of the Burning Heart &rarr; Girdle of Insight</td><td class="src-col"><span class="badge b-drop">Drop</span> / <span class="badge b-ah">AH</span></td><td>Uldaman / ZF caster sash or AH <em>of the Eagle / Shadow Wrath</em>.</td></tr>
+      <tr><td class="slot-col">Legs</td><td class="item-col">Shadecaster's Leggings / Shadoweave Pants</td><td class="src-col"><span class="badge b-drop">Drop</span></td><td><em>Shadecaster's Leggings</em> (<strong>Krol'dok</strong> &mdash; new Forever 40&ndash;45 dungeon!) or <em>Shadoweave Pants</em>.</td></tr>
+      <tr><td class="slot-col">Feet</td><td class="item-col">Shadoweave Boots / Highland Cloth Boots</td><td class="src-col"><span class="badge b-ah">AH</span> / <span class="badge b-guar">Guaranteed</span></td><td>Shadoweave for DPS, AB boots for PvP Stamina.</td></tr>
+      <tr><td class="slot-col">Ring 1 &amp; 2</td><td class="item-col">Songstone of Ironforge alt: Eye of Orgrimmar (45) + Band of Bossman</td><td class="src-col"><span class="badge b-guar">Guaranteed</span> / <span class="badge b-drop">Drop</span></td><td><em>Band of Bossman</em> (<strong>Krol'dok</strong>) + <em>Advisor's Ring</em> (WSG).</td></tr>
+      <tr><td class="slot-col">Trinkets</td><td class="item-col">Insignia of the Horde + Carrot on a Stick</td><td class="src-col"><span class="badge b-guar">Guaranteed</span></td><td><em>Carrot on a Stick</em> (+3% mount speed) from ZF quest <em>Gahz'rilla</em>!</td></tr>
+    </tbody>
+  </table>
+
+  <!-- BRACKET 9: 46-50 -->
+  <div class="gear-bracket-title">Bracket 9: Levels 46&ndash;50 (Hinterlands, Maraudon &amp; Alcaz Prison) <span>Focus: Tidesong Wand + Maraudon Blues</span></div>
+  <table class="gear-table">
+    <thead><tr><th class="slot-col">Slot</th><th class="item-col">Ideal Item</th><th class="src-col">Source</th><th>How to Obtain</th></tr></thead>
+    <tbody>
+      <tr><td class="slot-col">Weapon</td><td class="item-col">Resurgence Rod / Alcaz Willcrusher</td><td class="src-col"><span class="badge b-guar">Guaranteed</span> / <span class="badge b-drop">Drop</span></td><td><em>Resurgence Rod</em> (Maraudon quest <em>Legends of Maraudon</em>) or <em>Alcaz Willcrusher</em> (<strong>Alcaz Prison</strong>).</td></tr>
+      <tr><td class="slot-col">Wand</td><td class="item-col">Tidesong Wand (Alcaz Prison)</td><td class="src-col"><span class="badge b-drop">Drop</span></td><td><strong>Alcaz Prison</strong> (new Forever 48&ndash;53 dungeon!). Huge upgrade before AV at 51.</td></tr>
+      <tr><td class="slot-col">Head</td><td class="item-col">Dreamweave Circlet / Eye of Theradras</td><td class="src-col"><span class="badge b-ah">AH</span> / <span class="badge b-drop">Drop</span></td><td>Keep <em>Dreamweave Circlet</em> or Maraudon Princess drop.</td></tr>
+      <tr><td class="slot-col">Neck</td><td class="item-col">Gemshard Heart / Jintha'Alor Chain</td><td class="src-col"><span class="badge b-drop">Drop</span> / <span class="badge b-guar">Guaranteed</span></td><td>Maraudon (Princess Theradras) or Hinterlands quest rewards.</td></tr>
+      <tr><td class="slot-col">Shoulders</td><td class="item-col">Shadoweave Shoulders / Felcloth Shoulders (50)</td><td class="src-col"><span class="badge b-ah">AH</span></td><td>Upgrade to <strong>Felcloth Shoulders (+26 Shadow Dmg, Lv 50)</strong> via Tailoring/AH!</td></tr>
+      <tr><td class="slot-col">Back</td><td class="item-col">Cloak of the Hakkari / Shadow Wrath Cloak</td><td class="src-col"><span class="badge b-ah">AH</span></td><td>AH <em>of Shadow Wrath</em> (+13&ndash;15 Shadow) or Maraudon caster cloak.</td></tr>
+      <tr><td class="slot-col">Chest</td><td class="item-col">Dreamweave Vest / Robes of the Royal Crown</td><td class="src-col"><span class="badge b-ah">AH</span> / <span class="badge b-drop">Drop</span></td><td>Keep <em>Dreamweave Vest</em> until Felcloth / BRD.</td></tr>
+      <tr><td class="slot-col">Wrist</td><td class="item-col">Bracers of Shadow Wrath (Lv 48)</td><td class="src-col"><span class="badge b-ah">AH</span></td><td>AH green <em>of Shadow Wrath</em> (+14&ndash;16 Shadow).</td></tr>
+      <tr><td class="slot-col">Hands</td><td class="item-col">Grips of Control / Dreamweave Gloves</td><td class="src-col"><span class="badge b-drop">Drop</span> / <span class="badge b-ah">AH</span></td><td><em>Grips of Control</em> (<strong>Alcaz Prison</strong>) or keep <em>Dreamweave Gloves</em>.</td></tr>
+      <tr><td class="slot-col">Waist</td><td class="item-col">Girdle of Extracted Answers / Ban'thok (50+)</td><td class="src-col"><span class="badge b-drop">Drop</span></td><td><em>Girdle of Extracted Answers</em> (<strong>Alcaz Prison</strong>) &mdash; great pre-BRD belt.</td></tr>
+      <tr><td class="slot-col">Legs</td><td class="item-col">Shadecaster's Leggings / Felcloth Pants (52 soon)</td><td class="src-col"><span class="badge b-drop">Drop</span></td><td>Keep <em>Shadecaster's Leggings</em> (Krol'dok) until Sunken Temple / Felcloth.</td></tr>
+      <tr><td class="slot-col">Feet</td><td class="item-col">Boots of the Full Moon / Highland Cloth Boots</td><td class="src-col"><span class="badge b-guar">Guaranteed</span></td><td>Arathi Basin (48) or Hinterlands/Maraudon quest boots.</td></tr>
+      <tr><td class="slot-col">Ring 1 &amp; 2</td><td class="item-col">Advisor's Ring (48) + Blackstone / Owl Ring</td><td class="src-col"><span class="badge b-guar">Guaranteed</span> / <span class="badge b-drop">Drop</span></td><td>WSG Honored Lv 48 ring + Maraudon/Alcaz caster ring (<em>Wrex's Pinky Ring</em>).</td></tr>
+      <tr><td class="slot-col">Trinkets</td><td class="item-col">Insignia of the Horde + Rune of the Guard Captain / Eye of the Beast (soon)</td><td class="src-col"><span class="badge b-guar">Guaranteed</span></td><td>Hinterlands <em>Job Opening: Guard Captain of Revantusk Village</em> (great melee/utility) or Lv 50 Priest ST trinket next!</td></tr>
+    </tbody>
+  </table>
+
+  <!-- BRACKET 10: 51-55 -->
+  <div class="gear-bracket-title">Bracket 10: Levels 51&ndash;55 (Un'Goro, Sunken Temple, AV &amp; BRD) <span>Focus: Felcloth Set + AV Wand + BRD Blues</span></div>
+  <table class="gear-table">
+    <thead><tr><th class="slot-col">Slot</th><th class="item-col">Ideal Item</th><th class="src-col">Source</th><th>How to Obtain</th></tr></thead>
+    <tbody>
+      <tr><td class="slot-col">Weapon + OH</td><td class="item-col">Kindling Stave / Rod of the Ogre Magi (58) OR Witchblade + Drakestone</td><td class="src-col"><span class="badge b-drop">Drop</span></td><td><em>Drakestone of Shadow Wrath</em> (Sunken Temple drakes) + <em>Atal'ai</em> dagger or BRD staff.</td></tr>
+      <tr><td class="slot-col">Wand</td><td class="item-col">Wand of Biting Cold (Lv 51)</td><td class="src-col"><span class="badge b-guar">Guaranteed</span></td><td>Alterac Valley quest <em>Hero of the Frostwolf</em> (win 1 AV at Lv 51!).</td></tr>
+      <tr><td class="slot-col">Head</td><td class="item-col">Felcloth Hood (+30 Shadow Dmg, Lv 54)</td><td class="src-col"><span class="badge b-ah">AH</span></td><td>Tailoring BoE craft. Monster Shadow DPS helm!</td></tr>
+      <tr><td class="slot-col">Neck</td><td class="item-col">Star of Mystaria (+1% Hit) / Tooth of Gnarr</td><td class="src-col"><span class="badge b-drop">Drop</span></td><td>BRD / Strat Live (Balnazzar) or Un'Goro quest neck.</td></tr>
+      <tr><td class="slot-col">Shoulders</td><td class="item-col">Felcloth Shoulders (+26 Shadow Dmg)</td><td class="src-col"><span class="badge b-ah">AH</span></td><td>Tailoring BoE craft. Pre-raid BiS candidate!</td></tr>
+      <tr><td class="slot-col">Back</td><td class="item-col">Spritecaster Cape (+14 SpDmg)</td><td class="src-col"><span class="badge b-drop">Drop</span></td><td>BRD (Houndmaster Grebmar) &mdash; easy early BRD farm!</td></tr>
+      <tr><td class="slot-col">Chest</td><td class="item-col">Felcloth Robe (+36 Shadow Dmg, Lv 55)</td><td class="src-col"><span class="badge b-ah">AH</span></td><td>Tailoring BoE craft. Massive Shadowform damage spike.</td></tr>
+      <tr><td class="slot-col">Wrist</td><td class="item-col">Flameweave Cuffs / Shadow Wrath Bracers</td><td class="src-col"><span class="badge b-drop">Drop</span> / <span class="badge b-ah">AH</span></td><td>BRD (Lord Incendius) or AH <em>of Shadow Wrath</em> (+16&ndash;20 Shadow).</td></tr>
+      <tr><td class="slot-col">Hands</td><td class="item-col">Hands of Power (+26 SpDmg, Lv 55) / Felcloth Gloves</td><td class="src-col"><span class="badge b-drop">Drop</span> / <span class="badge b-ah">AH</span></td><td><em>Hands of Power</em> (BRD &mdash; General Angerforge) or <em>Felcloth Gloves</em> (+33 Shadow, AH).</td></tr>
+      <tr><td class="slot-col">Waist</td><td class="item-col">Ban'thok Sash (+12 SpDmg, +1% Hit!)</td><td class="src-col"><span class="badge b-drop">Drop</span></td><td>BRD (Ok'thor the Breaker &mdash; Ring of Law). PvP &amp; PvE BiS belt!</td></tr>
+      <tr><td class="slot-col">Legs</td><td class="item-col">Felcloth Pants (+37 Shadow Dmg, Lv 52)</td><td class="src-col"><span class="badge b-ah">AH</span></td><td>Tailoring BoE craft (Lv 52). Huge upgrade!</td></tr>
+      <tr><td class="slot-col">Feet</td><td class="item-col">Felcloth Boots (+28 Shadow Dmg, Lv 54)</td><td class="src-col"><span class="badge b-ah">AH</span></td><td>Tailoring BoE craft (or <em>Omnicast Boots</em> from BRD Golem Lord Argelmach).</td></tr>
+      <tr><td class="slot-col">Ring 1 &amp; 2</td><td class="item-col">Cyclopean Band / Songstone + Maiden's Circle</td><td class="src-col"><span class="badge b-drop">Drop</span> / <span class="badge b-ah">AH</span></td><td><em>Maiden's Circle</em> (BoE AH, +18 SpDmg) + BRD <em>Cyclopean Band</em> or <em>Eye of Orgrimmar</em>.</td></tr>
+      <tr><td class="slot-col">Trinkets</td><td class="item-col">Insignia of the Horde + Blessed Prayer Beads (Lv 50 Class Q)</td><td class="src-col"><span class="badge b-guar">Guaranteed</span></td><td>Lv 50 Sunken Temple Priest Class Quest! Incredible on-use trinket!</td></tr>
+    </tbody>
+  </table>
+
+  <!-- BRACKET 11: 56-60 -->
+  <div class="gear-bracket-title">Bracket 11: Levels 56&ndash;60 (Pre-Raid Shadow &amp; EU PvP Starter BiS) <span>Focus: 3% PvP Hit + Stamina + Shadow Dmg</span></div>
+  <table class="gear-table">
+    <thead><tr><th class="slot-col">Slot</th><th class="item-col">Ideal Item (PvP / Pre-Raid)</th><th class="src-col">Source</th><th>How to Obtain</th></tr></thead>
+    <tbody>
+      <tr><td class="slot-col">Weapon + OH</td><td class="item-col">Witchblade + Tome of Shadow Force (AV) OR Rod of the Ogre Magi</td><td class="src-col"><span class="badge b-drop">Drop</span> / <span class="badge b-guar">Guaranteed</span></td><td><em>Witchblade</em> (Scholo &mdash; Gandling) + <em>Tome of Shadow Force</em> (AV Exalted, +34 Shadow!) OR <em>Rod of the Ogre Magi</em> (DM North Tribute).</td></tr>
+      <tr><td class="slot-col">Wand</td><td class="item-col">Skul's Ghastly Touch (+14 Shadow)</td><td class="src-col"><span class="badge b-drop">Drop</span></td><td>Stratholme Live (Rare: Skul). Alt: <em>Bonecreeper Stylus</em> (Scholomance).</td></tr>
+      <tr><td class="slot-col">Head</td><td class="item-col">Spellweaver's Turban / Felcloth Hood / PvP R10 Helm</td><td class="src-col"><span class="badge b-drop">Drop</span> / <span class="badge b-guar">Guaranteed</span></td><td><em>Spellweaver's Turban</em> (UBRS &mdash; Drakkisath, +36 SpDmg, +1% Hit!) or <em>Blackmaw Hold / Shaper's Terrace</em> caster helm.</td></tr>
+      <tr><td class="slot-col">Neck</td><td class="item-col">Star of Mystaria (+1% Hit) / Diana's Pearl Necklace</td><td class="src-col"><span class="badge b-drop">Drop</span></td><td>Stratholme Live (Balnazzar / Cannon Master Willey).</td></tr>
+      <tr><td class="slot-col">Shoulders</td><td class="item-col">Burial Shawl / Felcloth Shoulders / R10 Shoulders</td><td class="src-col"><span class="badge b-drop">Drop</span> / <span class="badge b-ah">AH</span></td><td><em>Burial Shawl</em> (Scholomance mini-bosses, +20 SpDmg, +16 Int) or <em>Felcloth Shoulders</em> (+26 Shadow).</td></tr>
+      <tr><td class="slot-col">Back</td><td class="item-col">Amplifying Cloak / Archivist Cape of Shadow Wrath</td><td class="src-col"><span class="badge b-drop">Drop</span></td><td><em>Amplifying Cloak</em> (DM West &mdash; Magister Kalendris) or <em>Archivist Cape</em> (Strat Live).</td></tr>
+      <tr><td class="slot-col">Chest</td><td class="item-col">Robe of the Void / Winter Night (Tailoring) / Felcloth Robe</td><td class="src-col"><span class="badge b-ah">AH</span> / <span class="badge b-drop">Drop</span></td><td><em>Robe of Winter Night</em> (Tailoring BoE, +40 Shadow/Frost!) or <em>Shaper's Terrace</em> / R8 PvP Robe for Stamina.</td></tr>
+      <tr><td class="slot-col">Wrist</td><td class="item-col">Dryad's Wrist Bindings (WSG) / Sublime Wristguards</td><td class="src-col"><span class="badge b-guar">Guaranteed</span> / <span class="badge b-drop">Drop</span></td><td><em>Dryad's Wrist Bindings</em> (WSG Exalted, +22 SpDmg + Sta) or <em>Sublime Wristguards</em> (DM North).</td></tr>
+      <tr><td class="slot-col">Hands</td><td class="item-col">Felcloth Gloves (+33 Shadow) / Hands of Power (+26 SpDmg)</td><td class="src-col"><span class="badge b-ah">AH</span> / <span class="badge b-drop">Drop</span></td><td><em>Hands of Power</em> (BRD) for balanced stats; <em>Felcloth Gloves</em> for raw Shadow burst.</td></tr>
+      <tr><td class="slot-col">Waist</td><td class="item-col">Ban'thok Sash (+1% Hit) / Defiler's Cloth Girdle (AB)</td><td class="src-col"><span class="badge b-drop">Drop</span> / <span class="badge b-guar">Guaranteed</span></td><td><em>Ban'thok Sash</em> (BRD) for Hit cap; AB belt for Stamina in PvP.</td></tr>
+      <tr><td class="slot-col">Legs</td><td class="item-col">Skyshroud Leggings (+34 SpDmg) / Felcloth Pants (+37)</td><td class="src-col"><span class="badge b-drop">Drop</span> / <span class="badge b-ah">AH</span></td><td><em>Skyshroud Leggings</em> (LBRS &mdash; Highlord Omokk) has Stamina + Int + 34 SpDmg!</td></tr>
+      <tr><td class="slot-col">Feet</td><td class="item-col">Omnicast Boots (+22 SpDmg) / Defiler's Boots (AB)</td><td class="src-col"><span class="badge b-drop">Drop</span> / <span class="badge b-guar">Guaranteed</span></td><td><em>Omnicast Boots</em> (BRD &mdash; Golem Lord Argelmach) or R7 PvP Boots (Stamina + Shadow).</td></tr>
+      <tr><td class="slot-col">Ring 1 &amp; 2</td><td class="item-col">Don Julio's alt: Band of the Unicorn + Songstone / Maiden's Circle</td><td class="src-col"><span class="badge b-drop">Drop</span> / <span class="badge b-ah">AH</span></td><td><em>Maiden's Circle</em> (AH) + <em>Eye of Orgrimmar</em> (BRD Princess quest) or <em>Freezing Band</em> (PvP BiS BoE!).</td></tr>
+      <tr><td class="slot-col">Trinkets</td><td class="item-col">Insignia of the Horde + Briarwood Reed / Eye of the Beast</td><td class="src-col"><span class="badge b-drop">Drop</span> / <span class="badge b-guar">Guaranteed</span></td><td><em>Briarwood Reed</em> (UBRS &mdash; Jed Runewatcher, +29 SpDmg) or <em>Eye of the Beast</em> (UBRS Onyxia quest, +2% Spell Crit).</td></tr>
+    </tbody>
+  </table>
+
+  <div class="callout emerald">
+    <div class="callout-title">Dual Spec Healing Bag Checklist (Level 40&ndash;60)</div>
+    Keep 4&ndash;5 high-Intellect/Spirit/Healing pieces in your bags (like <em>Whitemane's Chapeau</em>, <em>Dreamweave Vest/Gloves/Circlet</em>, and a Spirit staff). Because <strong>Dreamweave</strong> grants both Spell Damage AND Healing, and <strong>Discipline Penance</strong> is super strong in 1.60.2, you can heal any dungeon from SM Cath to BRD/Scholo/Shaper's Terrace with minimal bag clutter!
+  </div>
+</section>
+
+<!-- ==================== CHAPTER 4: TALENT BUILDS & DUAL SPEC ==================== -->
+<section class="chapter-break">
+  <div class="chapter-header">
+    <h1>Talent Builds &amp; Level-by-Level Point Order</h1>
+    <span class="chapter-num">Chapter IV</span>
+  </div>
+
+  <p>
+    Your talent journey has <strong>two clean phases</strong>: (1) Levels 10&ndash;39 maximize <strong>Wand Specialization + Spirit Tap</strong> for zero-downtime leveling, and (2) at <strong>Level 40</strong> you respec your Primary slot into full <strong>Shadowform</strong> (31 points in Shadow) and unlock your <strong>Dual Spec (50g)</strong> as a <strong>Discipline (Penance) / Holy Healer</strong>.
+  </p>
+
+  <div class="grid-2">
+    <div class="card">
+      <div class="card-header">Build A: Levels 10&ndash;39 (Wand &amp; Shadow Leveling)</div>
+      <ol>
+        <li><strong>Lv 10&ndash;14:</strong> Spirit Tap <code>5/5</code> <em>(Zero downtime!)</em></li>
+        <li><strong>Lv 15&ndash;19:</strong> Wand Specialization <code>5/5</code> (Disc) <em>(+25% wand dmg!)</em></li>
+        <li><strong>Lv 20&ndash;21:</strong> Improved Shadow Word: Pain <code>2/2</code></li>
+        <li><strong>Lv 22&ndash;24:</strong> Shadow Focus <code>3/5</code> <em>(Reduces resists)</em></li>
+        <li><strong>Lv 25:</strong> Mind Flay <code>1/1</code></li>
+        <li><strong>Lv 26&ndash;27:</strong> Improved Psychic Scream <code>2/2</code> <em>(EU PvP lifesaver)</em></li>
+        <li><strong>Lv 28&ndash;29:</strong> Shadow Focus <code>5/5</code> (or Blackout <code>2/5</code> for PvP)</li>
+        <li><strong>Lv 30:</strong> Silence <code>1/1</code> <em>(Wins caster PvP!)</em></li>
+        <li><strong>Lv 31&ndash;35:</strong> Darkness <code>5/5</code> (+10% Shadow dmg)</li>
+        <li><strong>Lv 36&ndash;38:</strong> Shadow Reach <code>3/3</code> (+20% range &mdash; huge in PvP)</li>
+        <li><strong>Lv 39:</strong> Vampiric Embrace <code>1/1</code></li>
+      </ol>
+    </div>
+
+    <div class="card">
+      <div class="card-header">Build B: Level 40 Respec &rarr; 60 (Shadowform PvP/Solo)</div>
+      <p style="font-size:7.6pt;margin-bottom:4px;">At <strong>Lv 40</strong>, respec (1g) out of Wand Spec into 31 pts Shadow for <strong>Shadowform</strong> (50% Shadow mana discount!):</p>
+      <ol>
+        <li><strong>Lv 40 (31 pts Shadow):</strong> Spirit Tap <code>5/5</code>, Blackout <code>5/5</code> (or Imp MB), Imp SW:P <code>2/2</code>, Shadow Focus <code>3/5</code>, Imp Psychic Scream <code>2/2</code>, Mind Flay <code>1/1</code>, Shadow Reach <code>3/3</code>, Shadow Weaving <code>3/3</code> (personal amp), Silence <code>1/1</code>, Vampiric Embrace <code>1/1</code>, Darkness <code>4/5</code>, <strong>Shadowform <code>1/1</code></strong>.</li>
+        <li><strong>Lv 41:</strong> Finish Darkness <code>5/5</code> (or Dark Inspiration for group Spirit/mana regen).</li>
+        <li><strong>Lv 42&ndash;46 (Disc):</strong> Unbreakable Will <code>5/5</code> <em>(+15% stun/fear/silence resist!)</em></li>
+        <li><strong>Lv 47&ndash;48 (Disc):</strong> Martyrdom <code>2/2</code> <em>(Anti-melee pushback in PvP)</em></li>
+        <li><strong>Lv 49&ndash;51 (Disc):</strong> Improved Power Word: Shield <code>3/3</code></li>
+        <li><strong>Lv 52:</strong> Inner Focus <code>1/1</code> <em>(Free +25% crit Mind Blast / Devouring Plague!)</em></li>
+        <li><strong>Lv 53&ndash;55 (Disc):</strong> Meditation <code>3/3</code> <em>(15% in-combat mana regen)</em></li>
+        <li><strong>Lv 56&ndash;60:</strong> Finish Shadow Focus / Improved Mind Blast / Improved Mana Burn.</li>
+      </ol>
+    </div>
+  </div>
+
+  <div class="grid-2">
+    <div class="card">
+      <div class="card-header">Build C: Lv 40 Dual Spec &mdash; Disc (Penance) / Holy Healer</div>
+      <p style="font-size:7.6pt;margin-bottom:4px;">Patch 1.60.1/1.60.2 heavily buffed <strong>Discipline Penance</strong>. Use this off-spec for instant dungeon &amp; raid invites and premade BGs:</p>
+      <ul>
+        <li><strong>Core Discipline (31+ pts):</strong> Unbreakable Will <code>5/5</code>, Imp PW: Fortitude <code>2/2</code>, Imp PW: Shield <code>3/3</code>, Inner Focus <code>1/1</code>, Meditation <code>3/3</code>, Mental Agility <code>5/5</code>, Mental Strength <code>5/5</code>, <strong>Divine Spirit <code>1/1</code></strong>, <strong>Power Infusion <code>1/1</code></strong>, and <strong>Penance</strong> (Forever 1.60 Discipline keystone!).</li>
+        <li><strong>Holy Support (17&ndash;20 pts):</strong> Healing Focus <code>2/2</code>, Imp Renew <code>3/3</code>, Spell Warding / Divine Fury <code>5/5</code>, Inspiration <code>3/3</code>, Spiritual Healing.</li>
+        <li><strong>Why it's amazing:</strong> Zero gear stress &mdash; <em>Dreamweave</em> &amp; Spirit/Int blues work for both specs, and <em>Power Infusion + Penance</em> saves wipes effortlessly.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <div class="card-header">Build D: Level 60 Dedicated EU PvP Shadow (14/0/37)</div>
+      <p style="font-size:7.6pt;margin-bottom:4px;">Drop <em>Spirit Tap</em> once you're mostly doing BGs, duels, and endgame PvP (keep it if you still solo-farm open world):</p>
+      <ul>
+        <li><strong>Discipline (14 pts):</strong> Unbreakable Will <code>5/5</code>, Martyrdom <code>2/2</code>, Imp PW: Shield <code>3/3</code>, Inner Focus <code>1/1</code>, Meditation <code>3/3</code> (or Imp Mana Burn <code>2/2</code> for healer-killer BG play).</li>
+        <li><strong>Shadow (37 pts):</strong> Blackout <code>5/5</code>, Imp SW:P <code>2/2</code>, Shadow Focus <code>3/5</code> (hits 3% PvP spell hit cap easily!), Imp Psychic Scream <code>2/2</code>, Imp Mind Blast <code>5/5</code>, Mind Flay <code>1/1</code>, Imp Fade <code>2/2</code>, Shadow Reach <code>3/3</code>, Shadow Weaving <code>5/5</code> (personal amp), Silence <code>1/1</code>, Vampiric Embrace <code>1/1</code>, Imp VE / Dark Inspiration <code>1/1</code>, Darkness <code>5/5</code>, <strong>Shadowform <code>1/1</code></strong>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== CHAPTER 5: SPELLS, QUESTS & GOLD PLAN ==================== -->
+<section class="chapter-break">
+  <div class="chapter-header">
+    <h1>Spell Training Priority, Class Quests &amp; Lv 40 Gold Plan</h1>
+    <span class="chapter-num">Chapter V</span>
+  </div>
+
+  <h2>What to Train &amp; What to Skip (Save 50g+ by Level 40!)</h2>
+  <p>
+    Training every single rank at your Priest trainer will bankrupt you before Level 40. Follow this strict buy/skip table so you hit <strong>140&ndash;150g right at Level 40</strong> for both your Mount and Dual Spec:
+  </p>
+
+  <table>
+    <thead>
+      <tr>
+        <th style="width:14%">Action</th>
+        <th style="width:34%">Spells</th>
+        <th style="width:52%">Why</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="badge b-buy">Always Train</span></td>
+        <td><strong>Shadow Word: Pain</strong>, <strong>Mind Blast</strong>, <strong>Devouring Plague (Lv 20)</strong>, <strong>Shadow Word: Death (Lv 32)</strong>, <strong>Mind Flay</strong> (via talent), <strong>Power Word: Shield</strong>, <strong>Inner Fire</strong>, <strong>Power Word: Fortitude</strong>, <strong>Psychic Scream</strong>, <strong>Dispel Magic</strong>, <strong>Fear Ward</strong></td>
+        <td>Your core leveling &amp; EU PvP kit. Keep these maxed at every even level.</td>
+      </tr>
+      <tr>
+        <td><span class="badge b-buy">Train Rank 1</span></td>
+        <td><strong>Fade</strong>, <strong>Resurrection</strong>, <strong>Cure Disease / Abolish Disease</strong>, <strong>Shackle Undead</strong>, <strong>Mind Soothe</strong>, <strong>Mind Vision</strong>, <strong>Levitate</strong></td>
+        <td>Rank 1 gives full utility at a fraction of the gold cost. Upgrade Resurrection/Fade only at 60.</td>
+      </tr>
+      <tr>
+        <td><span class="badge b-buy">Healer Dual Spec</span></td>
+        <td><strong>Flash Heal</strong>, <strong>Greater Heal</strong>, <strong>Renew</strong>, <strong>Prayer of Healing</strong>, <strong>Penance</strong></td>
+        <td>Keep 1 current direct heal (<em>Lesser Heal &rarr; Heal &rarr; Flash Heal / Greater Heal</em>) while leveling; max the rest once you buy Dual Spec at 40.</td>
+      </tr>
+      <tr>
+        <td><span class="badge b-skip">Skip Until 60</span></td>
+        <td><strong>Smite</strong> (past Lv 10), <strong>Holy Fire</strong>, <strong>Holy Nova</strong>, <strong>Mind Control</strong> (optional fun PvP at 30), <strong>Mana Burn</strong> (buy at 40+ for PvP), <strong>Shadow Protection</strong> (buy at 50+), <strong>Lightwell</strong></td>
+        <td>Smite &amp; Holy Fire are dead weight once you have Greater Magic Wand + Mind Blast/Mind Flay. Skipping these easily saves <strong>45&ndash;60 gold</strong> by Level 40!</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="grid-2">
+    <div class="card">
+      <div class="card-header">Must-Do Priest Class Quests</div>
+      <ul>
+        <li><strong>Lv 10 &mdash; Undead Priest Quest (Brill &rarr; Undercity):</strong> Starts at Dark Cleric Beryl (Brill). Introduces Priest utility &amp; Undercity trainer Aelthalyste.</li>
+        <li><strong>Lv 20 &mdash; Devouring Plague &amp; Class Quest:</strong> Train baseline <strong>Devouring Plague</strong> at Lv 20 (all races in Forever 1.60!).</li>
+        <li><strong>Lv 50 &mdash; Sunken Temple Priest Quest (<em>Cenarion Aid / The Blood of Morphaz</em>):</strong> Starts at Priest trainer in Undercity/Orgrimmar. Rewards <strong>Blessed Prayer Beads</strong> (amazing on-use trinket!) or <em>Woestave</em>. Never skip this!</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="card-header">Level 40 Gold Budget (140g&ndash;150g Target)</div>
+      <ul>
+        <li><strong>Apprentice Riding + Mount (Lv 40):</strong> <strong>100g</strong> (or <strong>90g</strong> at Honored Undercity/Horde rep &mdash; includes 1 free skeletal horse!).</li>
+        <li><strong>Dual Spec (Lv 40):</strong> <strong>50g</strong> at your class trainer.</li>
+        <li><strong>How to hit 150g effortlessly:</strong>
+          (1) Skip unnecessary spells above;
+          (2) Auction every white crafting drop (Light/Medium/Heavy Leather, Silk/Mageweave, Elemental Earth/Fire, Swiftthistle, Grave Moss);
+          (3) Use your <strong>parked Lv 35 Hunter's Artisan profession cooldowns</strong> (Mooncloth/Transmute/Salt Shaker) to fund the gap!</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== CHAPTER 6: PROFESSIONS, CONSUMABLES & ADDONS ==================== -->
+<section class="chapter-break">
+  <div class="chapter-header">
+    <h1>Professions, Secondary Skills, Consumables &amp; Addons</h1>
+    <span class="chapter-num">Chapter VI</span>
+  </div>
+
+  <div class="grid-3">
+    <div class="card">
+      <div class="card-header">Option 1: EU PvP King</div>
+      <p><strong>Engineering + Mining</strong> (or Engi + Tailoring if Hunter funds ores)</p>
+      <ul>
+        <li><strong>Iron Grenades / Thorium Grenades:</strong> AOE stun + interrupt (castable while moving!).</li>
+        <li><strong>Gnomish Net-o-Matic / Mind Control Cap / Rocket Boots:</strong> Fixes Shadow's #1 weakness (mobility).</li>
+        <li><strong>Reflectors (Lv 60):</strong> Frost/Shadow/Fire Reflectors win 1v1s vs Mages &amp; Warlocks.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="card-header">Option 2: Self-Sufficient</div>
+      <p><strong>Tailoring + Enchanting</strong></p>
+      <ul>
+        <li>Craft your own <strong>Lesser/Greater Magic Wands</strong>, bags, <strong>Shadoweave</strong>, <strong>Dreamweave</strong>, and <strong>Felcloth</strong> gear.</li>
+        <li>Disenchant soulbound dungeon blues while leveling for steady AH shard gold.</li>
+        <li>At 60, craft <em>Truefaith Vestments</em> (Healer BiS) or <em>Robe of Winter Night</em> (Shadow).</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="card-header">Option 3: Pure Gold Printer</div>
+      <p><strong>Herbalism + Skinning</strong> (swap Skinning &rarr; Engi at 60)</p>
+      <ul>
+        <li>Zero gold sink while leveling; guarantees <strong>150g+ by Lv 40</strong> with zero stress.</li>
+        <li>Pick Grave Moss / Fadeleaf / Dreamfoil / Plaguebloom to sell on EU PvP AH or feed your parked Lv 35 Hunter's Alchemy!</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2>Secondary Skills (Do NOT Skip in Forever 1.60!)</h2>
+  <div class="grid-3">
+    <div class="card">
+      <div class="card-header">First Aid (Mandatory)</div>
+      <p>You can <strong>Psychic Scream &rarr; Bandage WITHOUT dropping Shadowform</strong>! Saves massive mana in PvP and soloing. Train Artisan First Aid at Lv 35 (Hammerfall, Arathi Highlands).</p>
+    </div>
+    <div class="card">
+      <div class="card-header">Cooking (XP Buff!)</div>
+      <p>In WoW Forever 1.60, <strong>crafted food grants a minor XP bonus</strong> alongside Stamina/Spirit! Keep Cooking leveled and always eat before grinding; use <strong>world campfires</strong> for outdoor rested XP.</p>
+    </div>
+    <div class="card">
+      <div class="card-header">Fishing (Gold + Mats)</div>
+      <p>Pairs with your installed <code>ForeverFishing</code> &amp; <code>BetterFishing</code> addons. Fish <em>Oily Blackmouth</em>, <em>Stonescale Eel</em>, and <em>Nightfin Snapper</em> (MP5 food!) for huge AH gold.</p>
+    </div>
+  </div>
+
+  <div class="grid-2">
+    <div class="card">
+      <div class="card-header">Key PvP &amp; Leveling Consumables</div>
+      <ul>
+        <li><strong>Free Action Potion (FAP):</strong> Destroys Rogues &amp; Warriors in world PvP (30s stun/slow immunity).</li>
+        <li><strong>Limited Invulnerability Potion (LIP):</strong> 6s physical immunity when jumped by melee.</li>
+        <li><strong>Major Mana Potions &amp; Dark/Demonic Runes:</strong> Emergency mana in long BG fights.</li>
+        <li><strong>Elixir of Shadow Power (+40 Shadow) &amp; Greater Arcane Elixir:</strong> Cheap PvP/raid damage spike.</li>
+        <li><strong>Nightfin Soup / Sagefish Delight:</strong> MP5 food for effortless mana sustain.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="card-header">Your Installed Forever Addons (Already Updated!)</div>
+      <ul>
+        <li><code>ForeverGuide</code> &amp; <code>ForeverDungeonJournal</code>: Tracks all 9 new Forever dungeons, quests, and boss loot in-game.</li>
+        <li><code>AtlasLootClassic</code> &amp; <code>AtlasBIStooltips</code>: Check dungeon loot &amp; BiS tooltips instantly.</li>
+        <li><code>EnhanceQoL</code>, <code>Baganator</code>, <code>Syndicator</code>, <code>OpenMap</code>, <code>TomTom</code>: Clean UI, bag management &amp; waypoints.</li>
+        <li><code>WhatsTraining</code> &amp; <code>Auctionator</code>: See upcoming spell costs &amp; snipe <em>of the Owl / Shadow Wrath</em> AH gear.</li>
+        <li><strong>Optional PvP Addon:</strong> Consider adding a lightweight Cast Bar / Enemy Buff tracker (or enable castbars in <code>EnhanceQoL</code>) so you never miss a <em>Silence</em> or <em>Dispel Magic</em>!</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== CHAPTER 7: ROTATION, PVP MATCHUPS & MACROS ==================== -->
+<section class="chapter-break">
+  <div class="chapter-header">
+    <h1>Combat Rotation, EU PvP 1v1 Matchups &amp; Macros</h1>
+    <span class="chapter-num">Chapter VII</span>
+  </div>
+
+  <div class="art-banner">
+    <img src="assets/art_pvp_shadowform.jpg" alt="Undead Shadow Priest in Shadowform PvP" />
+    <div class="art-banner-caption">Shadowform Dominance &mdash; Power Word: Shield, Psychic Scream &amp; Mind Flay on EU PvP</div>
+  </div>
+
+  <h2>Leveling Rotation &amp; Mastering the 5-Second Rule</h2>
+  <div class="grid-2">
+    <div class="card">
+      <div class="card-header">Levels 1&ndash;39 (Zero-Downtime Wand Weaving)</div>
+      <ol>
+        <li>Pre-cast <strong>Power Word: Shield</strong> (or cast right after pull) to prevent spell pushback.</li>
+        <li>Open with <strong>Mind Blast</strong> (max range) &rarr; immediately apply <strong>Shadow Word: Pain</strong>.</li>
+        <li><em>(Lv 20+, Elites/PvP):</em> Cast <strong>Devouring Plague</strong>.</li>
+        <li><strong>STOP CASTING and Wand the mob to death.</strong> Your 5-second mana regen rule ticks while wanding, and when the mob dies, <strong>Spirit Tap (5/5)</strong> refills your mana to 100%!</li>
+        <li><em>(Lv 32+):</em> Use <strong>Shadow Word: Death</strong> ONLY when it will <strong>kill</strong> the mob (avoids the 30% max HP recoil!).</li>
+      </ol>
+    </div>
+    <div class="card">
+      <div class="card-header">Levels 40&ndash;60 (Shadowform 50% Mana Discount!)</div>
+      <ol>
+        <li>Stay in <strong>Shadowform</strong> (50% cheaper Shadow spells + 15% physical DR!).</li>
+        <li>Open: <strong>Mind Blast</strong> &rarr; <strong>Vampiric Embrace</strong> (on tough mobs/elites; 20% self-heal!) &rarr; <strong>Shadow Word: Pain</strong>.</li>
+        <li>Channel <strong>Mind Flay</strong> (slows mob + builds personal <em>Shadow Weaving</em> stacks).</li>
+        <li>Finish with <strong>Shadow Word: Death</strong> (execute!) or Wand the last 15% HP to trigger <strong>Spirit Tap</strong> cleanly.</li>
+        <li>Use <strong>Inner Focus</strong> on cooldown with <em>Mind Blast</em> or <em>Devouring Plague</em> for free crits!</li>
+      </ol>
+    </div>
+  </div>
+
+  <h2>EU PvP 1v1 Matchup Cheat Sheet (All 8 Classes)</h2>
+  <table>
+    <thead>
+      <tr>
+        <th style="width:13%">Enemy</th>
+        <th style="width:12%">Difficulty</th>
+        <th style="width:75%">Gameplan &amp; Key Counters</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>Warrior</strong></td><td><span class="badge b-guar">Favored</span></td><td>Keep <em>PW:S</em> + <em>Inner Fire</em> + <em>Touch of Weakness</em> up. Dot with SW:P + Devouring Plague, spam <strong>Mind Flay</strong> to kite. Use <strong>WotF</strong> on Intimidating Shout; wait for Berserker Rage to end before Psychic Scream!</td></tr>
+      <tr><td><strong>Rogue</strong></td><td><span class="badge b-ah">Skill</span></td><td>Keep <em>PW:S</em> &amp; <em>Inner Fire</em> active whenever roaming! Trinket Kidney Shot &rarr; <strong>Psychic Scream</strong> &rarr; apply <strong>SW:P + Devouring Plague</strong> (prevents Vanish restealth!) &rarr; Mind Flay + SW:Death. FAP makes this a free win.</td></tr>
+      <tr><td><strong>Mage</strong></td><td><span class="badge b-guar">Favored</span></td><td><strong>Spam offensive Dispel Magic!</strong> Strip Ice Barrier, Arcane Intellect, and Frost Nova off yourself. Save <strong>Silence</strong> for Polymorph or Evocation, and bait Counterspell with fake-casts.</td></tr>
+      <tr><td><strong>Warlock</strong></td><td><span class="badge b-ah">Skill</span></td><td><strong>WotF</strong> breaks Fear/Death Coil/Seduce! Dispel their buffs/dots, <strong>Silence</strong> Fear/Shadowbolt, and use <strong>Mana Burn</strong> if they try to drain-tank. Watch out for Felhunter Spell Lock!</td></tr>
+      <tr><td><strong>Hunter</strong></td><td><span class="badge b-ah">Even</span></td><td>Stand in their <strong>dead zone (5&ndash;8 yds)</strong> or hug melee range! Fear their pet + Hunter together, keep SW:P + Devouring Plague ticking, and watch out for Viper Sting (use Abolish Disease / Mana Burn them back).</td></tr>
+      <tr><td><strong>Paladin</strong></td><td><span class="badge b-guar">Favored</span></td><td><strong>Mana Burn</strong> + <strong>Dispel Magic</strong> (strip Blessing of Freedom/Wisdom/Seal!). Save <strong>Silence</strong> when they drop below 40% HP to stop Flash of Light / Holy Light, then burst with Mind Blast + SW:Death.</td></tr>
+      <tr><td><strong>Druid</strong></td><td><span class="badge b-guar">Favored</span></td><td><strong>Dispel</strong> their HoTs (Rejuvenation/Regrowth) and Innervate! Spam <strong>Mana Burn</strong> whenever they sit in Caster/Bear form; Silence their heals.</td></tr>
+      <tr><td><strong>Mirror Priest</strong></td><td><span class="badge b-ah">Skill</span></td><td>Save <strong>WotF</strong> for their Psychic Scream! Dispel their <em>PW:S</em> immediately, Abolish Disease their <em>Devouring Plague</em>, and win the Silence + Mana Burn war.</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Essential Shadow Priest Macros (Copy-Paste Ready)</h2>
+  <div class="grid-2">
+    <div>
+      <h3>1. Stopcasting Silence (Instant Interrupt)</h3>
+      <pre>#showtooltip Silence
+/stopcasting
+/cast [@mouseover,harm,nodead][] Silence</pre>
+
+      <h3>2. Stopcasting Psychic Scream (Emergency Peel)</h3>
+      <pre>#showtooltip Psychic Scream
+/stopcasting
+/cast Psychic Scream</pre>
+
+      <h3>3. No-Cancel Wand Shoot (Never Turns Off!)</h3>
+      <pre>#showtooltip Shoot
+/cast !Shoot</pre>
+    </div>
+    <div>
+      <h3>4. Smart Mouseover Dispel Magic (Ally OR Enemy!)</h3>
+      <pre>#showtooltip Dispel Magic
+/cast [@mouseover,exists,nodead][] Dispel Magic</pre>
+
+      <h3>5. Mouseover Power Word: Shield (Self Fallback)</h3>
+      <pre>#showtooltip Power Word: Shield
+/cast [@mouseover,help,nodead][help,nodead][@player] Power Word: Shield</pre>
+
+      <h3>6. Inner Focus + Big Burst (Mind Blast / DP)</h3>
+      <pre>#showtooltip Mind Blast
+/cast Inner Focus
+/cast Mind Blast</pre>
+    </div>
+  </div>
+
+  <div class="callout">
+    <div class="callout-title">Final Quick-Start Checklist</div>
+    1. Park your Hunter at <strong>Lv 35</strong> in Undercity/Orgrimmar (Artisan professions + rested XP). &bull;
+    2. Mail your new Undead Priest <strong>4 bags, Lesser Magic Wand (Lv 5), Greater Magic Wand (Lv 13), and 10g</strong>. &bull;
+    3. Level <strong>Spirit Tap (5/5) &rarr; Wand Spec (5/5)</strong> first, eat crafted Cooking food for the Forever XP buff, and do <strong>one quest-loaded clear</strong> of each Classic + Forever dungeon. &bull;
+    4. Hit <strong>Level 40 with 140&ndash;150g</strong> &rarr; buy <strong>Mount + Dual Spec (50g)</strong> &rarr; respec Primary into <strong>Shadowform</strong> and Secondary into <strong>Discipline (Penance) Healer</strong>!
+  </div>
+</section>
+
+</body>
+</html>
