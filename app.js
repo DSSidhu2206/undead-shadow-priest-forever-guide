@@ -18,9 +18,11 @@
 
   const lookup = new Map(entries.map((e) => [e.name.toLowerCase(), e]));
   const escaped = entries.map((e) => e.name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
-  const masterRegex = new RegExp(`\\b(${escaped.join("|")})\\b`, "g");
+  const pattern = `(?<![A-Za-z0-9'])(${escaped.join("|")})(?![A-Za-z0-9'])`;
+  const testRegex = new RegExp(pattern, "i");
+  const masterRegex = new RegExp(pattern, "gi");
 
-  // Auto-link text nodes inside content sections (skip cover, headers, pre/code, buttons, already-linked)
+  // Auto-link text nodes inside content sections
   function linkifyNode(root) {
     const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
       acceptNode(node) {
@@ -30,7 +32,7 @@
         if (p.closest(".cover-page, .web-toolbar, .wow-tooltip, pre, code, h1, h2, .chapter-header, .gear-bracket-title, .wow-link, button, script, style")) {
           return NodeFilter.FILTER_REJECT;
         }
-        return masterRegex.test(node.nodeValue) ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT;
+        return testRegex.test(node.nodeValue) ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT;
       }
     });
 
@@ -64,6 +66,46 @@
       }
       textNode.parentNode.replaceChild(frag, textNode);
     }
+  }
+
+  // Ensure EVERY gear table item cell has a hover tooltip even if not explicitly in data.js
+  function ensureAllGearCellsHaveTooltips() {
+    document.querySelectorAll(".gear-table tbody tr").forEach((row) => {
+      const slotCell = row.querySelector("td.slot-col");
+      const itemCell = row.querySelector("td.item-col");
+      const srcCell = row.querySelector("td.src-col");
+      const howCell = row.cells[3];
+      if (!itemCell || !slotCell || !howCell) return;
+      if (itemCell.querySelector(".wow-link")) return; // already linked!
+      const rawName = itemCell.textContent.trim();
+      if (!rawName || rawName.toLowerCase().startsWith("empty")) return;
+
+      const srcType = srcCell && srcCell.querySelector(".b-guar")
+        ? "GUARANTEED"
+        : srcCell && srcCell.querySelector(".b-drop")
+        ? "DROP"
+        : "AH";
+      const key = `auto:${rawName.toLowerCase()}`;
+      lookup.set(key, {
+        name: rawName,
+        type: "item",
+        data: {
+          rarity: srcType === "DROP" ? "rare" : "uncommon",
+          slot: slotCell.textContent.trim(),
+          stats: ["Level-bracket recommended Shadow/Priest upgrade"],
+          sourceType: srcType,
+          source: howCell.textContent.trim(),
+          tip: "Hover other highlighted dungeons, spells, and items for full Forever 1.60.2 details."
+        }
+      });
+      const span = document.createElement("span");
+      span.className = `wow-link wow-item rarity-${srcType === "DROP" ? "rare" : "uncommon"}`;
+      span.textContent = rawName;
+      span.dataset.tipKey = key;
+      span.tabIndex = 0;
+      itemCell.textContent = "";
+      itemCell.appendChild(span);
+    });
   }
 
   // Create floating tooltip container
@@ -159,7 +201,10 @@
 
   document.addEventListener("mouseout", (e) => {
     const el = e.target.closest(".wow-link");
-    if (el && el === activeTarget) hideTooltip();
+    if (el && el === activeTarget) {
+      const rel = e.relatedTarget;
+      if (!rel || !el.contains(rel)) hideTooltip();
+    }
   });
 
   document.addEventListener("click", (e) => {
@@ -240,11 +285,17 @@
     });
   }
 
-  // Run on DOM ready
-  document.addEventListener("DOMContentLoaded", () => {
+  function init() {
     linkifyNode(document.body);
+    ensureAllGearCellsHaveTooltips();
     addCopyButtons();
     initToolbar();
     initChecklists();
-  });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init);
+  } else {
+    init();
+  }
 })();

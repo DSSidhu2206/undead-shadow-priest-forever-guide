@@ -27,11 +27,11 @@ window.GRIMOIRE_DB = {
       tip: "Only bother if you plan to skip Blackfathom Deeps at Lv 22."
     },
     "Gravestone Scepter": {
-      rarity: "rare", slot: "Ranged • Wand", req: 22,
-      stats: ["29.0 DPS (34–64 Shadow, 1.70 speed)", "+5 Shadow Resistance"],
+      rarity: "rare", slot: "Ranged • Wand", req: 18,
+      stats: ["29.0 DPS (30–57 Shadow, 1.50 speed — Forever 1.60)", "+3 Spirit", "+4 Shadow Resistance"],
       sourceType: "GUARANTEED",
-      source: "Quest: Blackfathom Villainy (Horde) — Starts at Bashana Runetotem in Thunder Bluff (70.8, 33.8) or Argent Guard Manados. Objective: Kill Twilight Lord Kelris in Blackfathom Deeps (Ashenvale 14.5, 14.3).",
-      tip: "Legendary leveling wand. 29.0 Shadow DPS at level 22 is absurd — lasts until level 34–38!"
+      source: "Quest: Blackfathom Villainy (Horde) — Starts at Bashana Runetotem in Thunder Bluff (70.8, 33.8). Kill Twilight Lord Kelris in Blackfathom Deeps (Ashenvale 14.5, 14.3).",
+      tip: "Legendary leveling wand (Req Lv 18 in Forever 1.60!). 29.0 Shadow DPS + Spirit carries you easily until Lv 34–38!"
     },
     "Blackbone Wand": {
       rarity: "common", slot: "Ranged • Wand", req: 34,
@@ -83,97 +83,118 @@ window.GRIMOIRE_DB = {
       tip: "Pre-raid BiS Shadow PvP & PvE wand!"
     },
 
-    // --- WEAPONS & OFF-HANDS ---
+    // --- WEAPONS & OFF-HANDS (VERIFIED FOREVER 1.60.2 STATS, DEC 2026) ---
     "Crescent Staff": {
       rarity: "rare", slot: "Two-Hand • Staff", req: 18,
-      stats: ["+7 Stamina", "+7 Intellect", "+7 Spirit"],
+      stats: ["+7 Agility", "+7 Intellect", "+7 Stamina", "+26 Spell Power (Forever 1.60!)"],
       sourceType: "GUARANTEED",
       source: "Quest: Leaders of the Fang (Wailing Caverns). Starts at Nara Wildmane in Thunder Bluff (75.6, 31.2). Kill the 4 Fanglords in WC (Barrens 46.0, 36.4).",
-      tip: "Best early leveling staff in the game — +7 Spirit feeds Spirit Tap massively. Lasts until BFD's Rod of the Sleepwalker."
+      tip: "Massively buffed in Forever 1.60 with +26 Spell Power! Best guaranteed early staff in the game."
+    },
+    "Odo's Ley Staff": {
+      rarity: "rare", slot: "Two-Hand • Staff", req: 21,
+      stats: ["+12 Spirit", "+5 Stamina", "+17 Spell Power", "+52 Healing (Forever 1.60!)"],
+      sourceType: "DROP",
+      source: "Drop: Odo the Blindwatcher (Shadowfang Keep, Silverpine Forest 44.8, 67.8).",
+      tip: "Insane +12 Spirit & +52 Healing staff for SFK / dungeon healing if you want Spirit Tap sustain."
     },
     "Rod of the Sleepwalker": {
       rarity: "rare", slot: "Two-Hand • Staff", req: 24,
-      stats: ["+10 Intellect", "+10 Spirit"],
+      stats: ["+11 Spirit", "+32 Spell Power (Forever 1.60!)"],
       sourceType: "DROP",
       source: "Drop: Twilight Lord Kelris (Blackfathom Deeps, Ashenvale 14.5, 14.3). ~25% drop rate.",
-      tip: "Drops from the exact same boss you kill for Gravestone Scepter! +10 Spirit +10 Int is pure leveling perfection."
-    },
-    "Hypnotic Blade": {
-      rarity: "rare", slot: "Main Hand • Dagger", req: 34,
-      stats: ["+8 Intellect", "+3 Spirit", "+9 Spell Damage & Healing"],
-      sourceType: "DROP",
-      source: "Drop: Arcanist Doan (Scarlet Monastery Library, Tirisfal Glades 85.3, 32.1). ~25% drop rate.",
-      tip: "Pair with Orb of Lorica or Prophetic Cane. Huge early Spell Power + Intellect."
+      tip: "Re-itemized in Forever 1.60 to +32 Spell Power + 11 Spirit! Drops from the same boss as Gravestone Scepter."
     },
     "Illusionary Rod": {
       rarity: "rare", slot: "Two-Hand • Staff", req: 34,
-      stats: ["+15 Intellect", "+10 Spirit", "+7 Stamina"],
+      stats: ["+7 Spirit", "+6 Intellect", "+10 Stamina", "+44 Spell Power", "+14 Crit Rating (Forever 1.60!)"],
       sourceType: "DROP",
       source: "Drop: Arcanist Doan (Scarlet Monastery Library, Tirisfal Glades 85.3, 32.1). ~25% drop rate.",
-      tip: "If you don't have a good off-hand yet, Illusionary Rod is a monster stat-stick for both Shadow and Dungeon Healing."
+      tip: "MONSTER Forever 1.60 upgrade! +44 Spell Power and +14 Crit Rating at Lv 34 crushes Hypnotic Blade!"
+    },
+    "Hypnotic Blade": {
+      rarity: "rare", slot: "Main Hand • Dagger", req: 34,
+      stats: ["+8 Intellect", "+3 Spirit (pair with high-SP Off-Hand)"],
+      sourceType: "DROP",
+      source: "Drop: Arcanist Doan (Scarlet Monastery Library, Tirisfal Glades 85.3, 32.1). ~25% drop rate.",
+      tip: "In Forever 1.60, Illusionary Rod (+44 SP, +14 Crit) from the same boss is much stronger unless you have a huge Spell Power off-hand."
     },
     "Bloodspine Staff": {
       rarity: "rare", slot: "Two-Hand • Staff", req: 36,
-      stats: ["Forever 1.60 Caster Staff — High Int / Spirit / Spell Power"],
+      stats: ["Forever 1.60 Caster Staff — High Spell Power + Int / Spirit"],
       sourceType: "DROP",
-      source: "Drop: The Drowned City (New WoW Forever 1.60 Dungeon, Lv 35–40).",
-      tip: "One of the premier Forever 1.60 caster weapons right as you approach Level 40 Shadowform."
+      source: "Drop: Deathless Marrow (The Drowned City — New WoW Forever 1.60 Dungeon, Lv 35–40).",
+      tip: "Premier Forever 1.60 dungeon staff right before your Level 40 Shadowform spike."
     },
     "Hand of Righteousness": {
       rarity: "rare", slot: "Main Hand • Mace", req: 39,
-      stats: ["+10 Spirit", "+6 Intellect", "+14 Healing / Spell Power"],
+      stats: ["+7 Stamina", "+8 Spirit (Forever 1.60)"],
       sourceType: "DROP",
       source: "Drop: High Inquisitor Whitemane (Scarlet Monastery Cathedral, Tirisfal Glades 85.3, 32.1).",
-      tip: "Awesome main-hand for your Level 40 Discipline (Penance) Dual Spec healer bag!"
+      tip: "Solid main-hand for your Level 40 Discipline (Penance) Dual Spec healer bag when paired with a healing off-hand."
     },
     "Shadowlight Athame": {
       rarity: "rare", slot: "Main Hand • Dagger", req: 41,
       stats: ["Forever 1.60 Shadow/Caster Dagger — Spell/Shadow Power + Int"],
       sourceType: "DROP",
-      source: "Drop: Krol'dok (New WoW Forever 1.60 Dungeon, Lv 40–45).",
+      source: "Drop: Twilight Commander Zarmok (Krol'dok — New WoW Forever 1.60 Dungeon, Lv 40–45).",
       tip: "Tailor-made for Level 40+ Shadowform Priests. Pair with a Shadow Wrath or Spirit off-hand!"
     },
     "Zum'rah's Vexing Cane": {
-      rarity: "rare", slot: "Two-Hand • Staff", req: 42,
-      stats: ["+10 Intellect", "+10 Stamina", "+21 Spell Damage & Healing"],
+      rarity: "rare", slot: "Two-Hand • Staff", req: 43,
+      stats: ["+10 Intellect", "+10 Stamina", "+54 Spell Power (Forever 1.60!)"],
       sourceType: "DROP",
       source: "Drop: Witch Doctor Zum'rah (Zul'Farrak, Tanaris 38.6, 20.0). ~20% drop rate.",
-      tip: "Big Stamina + 21 Spell Damage makes this a beast for EU PvP in Tanaris & Hinterlands."
+      tip: "Massively buffed to +54 Spell Power + 10 Stamina in Forever 1.60! Monster EU PvP weapon for the 40s."
     },
     "Resurgence Rod": {
-      rarity: "rare", slot: "Two-Hand • Staff", req: 47,
-      stats: ["+11 Intellect", "+15 Spirit", "+11 Stamina", "Equip: +11 Spell Damage & Healing"],
+      rarity: "rare", slot: "Two-Hand • Staff", req: 45,
+      stats: ["+11 MP5", "+37 Spell Power", "+112 Healing (Forever 1.60!)"],
       sourceType: "GUARANTEED",
-      source: "Quest: Legends of Maraudon (Maraudon, Desolace). Starts at Cavindra inside Maraudon or Maurin Bonesplitter (Desolace 52.2, 53.4). Kill Princess Theradras.",
-      tip: "Guaranteed blue staff with insane balanced stats for both Shadow and Healer specs."
+      source: "Quest: Legends of Maraudon (Maraudon, Desolace). Kill Princess Theradras.",
+      tip: "Guaranteed BiS Dual Spec Healer staff (+112 Healing + 11 MP5!) and still packs +37 Spell Power for Shadow."
+    },
+    "Kindling Stave": {
+      rarity: "rare", slot: "Two-Hand • Staff", req: 48,
+      stats: ["+12 Intellect", "+10 Stamina", "+60 Spell Power", "+14 Crit Rating (Forever 1.60!)"],
+      sourceType: "DROP",
+      source: "Drop: Pyromancer Loregrain (Blackrock Depths, Blackrock Mountain). ~25% drop rate.",
+      tip: "Insane Lv 48–57 Shadow staff in Forever 1.60: +60 SP and +14 Crit Rating (and DoTs crit!)."
     },
     "Alcaz Willcrusher": {
       rarity: "rare", slot: "Weapon • Caster", req: 49,
-      stats: ["Forever 1.60 Caster Weapon — Spell Power + Stamina/Int"],
+      stats: ["Forever 1.60 Caster Weapon — High Spell Power + Stamina/Int"],
       sourceType: "DROP",
-      source: "Drop: Alcaz Prison (New WoW Forever 1.60 Dungeon, Lv 48–53, Dustwallow Marsh).",
+      source: "Drop: Overseer Wrex (Alcaz Prison — New WoW Forever 1.60 Dungeon, Lv 48–53, Dustwallow Marsh).",
       tip: "Run Alcaz Prison once with all quests for huge XP and a shot at this + Tidesong Wand."
+    },
+    "Ironbark Staff": {
+      rarity: "epic", slot: "Two-Hand • Staff", req: 55,
+      stats: ["+15 Intellect", "+18 Stamina", "+88 Spell Power", "+28 Crit Rating (Forever 1.60!)"],
+      sourceType: "GUARANTEED",
+      source: "Vendor: Arathi Basin Exalted (Rutherford Twyn / Defilers vendor, Arathi Highlands).",
+      tip: "GOD-TIER EU PvP Shadow Staff in Forever 1.60! +88 Spell Power, +28 Crit Rating, and +18 Stamina!"
     },
     "Witchblade": {
       rarity: "rare", slot: "Main Hand • Dagger", req: 57,
       stats: ["+8 Intellect", "+14 Spell Damage & Healing"],
       sourceType: "DROP",
       source: "Drop: Darkmaster Gandling (Scholomance, Western Plaguelands 69.0, 73.0). ~15% drop rate.",
-      tip: "Pairs cleanly with Tome of Shadow Force (AV Exalted) for +48 Shadow Damage before raiding!"
+      tip: "Pairs with Tome of Shadow Force (AV Exalted), though Forever 1.60 staves like Rod of the Ogre Magi (+72 SP) & Ironbark Staff (+88 SP) now rival or beat 1H+OH!"
     },
     "Tome of Shadow Force": {
       rarity: "epic", slot: "Held In Off-Hand", req: 60,
       stats: ["+34 Shadow Spell Damage", "+8 Stamina"],
       sourceType: "GUARANTEED",
       source: "Vendor: Alterac Valley Exalted (Jekyll Flandring, Alterac Mountains 62.6, 59.0). Costs ~130g.",
-      tip: "EPIC guaranteed pre-raid BiS Shadow off-hand! Zero RNG, huge PvP Stamina + 34 Shadow Power."
+      tip: "EPIC guaranteed pre-raid Shadow off-hand if running 1H + Off-Hand."
     },
     "Rod of the Ogre Magi": {
       rarity: "rare", slot: "Two-Hand • Staff", req: 58,
-      stats: ["+14 Intellect", "+11 Stamina", "+7 Spirit", "+23 Spell Damage & Healing", "+1% Spell Crit"],
+      stats: ["+11 Spirit", "+20 Intellect", "+14 Stamina", "+72 Spell Power", "+14 Crit Rating (Forever 1.60!)"],
       sourceType: "DROP",
       source: "Drop: Gordok Tribute Chest (Dire Maul North Tribute Run, Feralas 62.5, 24.9). ~25% drop rate.",
-      tip: "All-around PvP & PvE monster staff — Stamina, Crit, and Spell Power in one slot."
+      tip: "Re-itemized to +72 Spell Power + 14 Crit Rating in Forever 1.60! Easy pre-raid BiS PvP & PvE staff."
     },
 
     // --- ARMOR & ACCESSORIES (KEY MILESTONES) ---
