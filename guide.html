@@ -7,6 +7,28 @@
 </head>
 <body>
 
+<!-- ==================== INTERACTIVE WEB TOOLBAR (HIDDEN IN PDF) ==================== -->
+<nav class="web-toolbar">
+  <div class="toolbar-brand">THE FORSAKEN GRIMOIRE &bull; 1.60.2</div>
+  <div class="toolbar-nav">
+    <a href="#ch1">I. Meta</a>
+    <a href="#ch2">II. Zones</a>
+    <a href="#ch3">III. Gear</a>
+    <a href="#ch4">IV. Talents</a>
+    <a href="#ch5">V. Spells &amp; Gold</a>
+    <a href="#ch6">VI. Profs</a>
+    <a href="#ch7">VII. PvP &amp; Macros</a>
+    <a class="pdf-btn" href="Undead_Shadow_Priest_Forever_Guide.pdf" download>Download PDF</a>
+  </div>
+  <div class="toolbar-controls">
+    <input id="grimoire-search" type="search" placeholder="Filter gear (e.g. Wand, BRD)..." />
+    <button class="filter-btn active" data-filter="ALL">All</button>
+    <button class="filter-btn" data-filter="GUARANTEED">Guaranteed</button>
+    <button class="filter-btn" data-filter="DROP">Drop</button>
+    <button class="filter-btn" data-filter="AH">AH</button>
+  </div>
+</nav>
+
 <!-- ==================== COVER PAGE ==================== -->
 <section class="cover-page">
   <img class="cover-bg" src="assets/cover_undead_spriest.jpg" alt="Undead Shadow Priest before Undercity" />
@@ -46,7 +68,12 @@
 </section>
 
 <!-- ==================== CHAPTER 1: OVERVIEW & FOREVER 1.60.2 ==================== -->
-<section>
+<div class="page-sheet">
+<div class="hover-hint">
+  <span><strong>Interactive Mode:</strong> Hover over any colored <strong>Item</strong>, <strong>Spell / Talent</strong>, or <strong>Dungeon</strong> to see exact stats, boss/NPC coordinates, quests &amp; Forever 1.60.2 tips!</span>
+  <span>Use the top bar to filter gear or copy macros.</span>
+</div>
+<section id="ch1">
   <div class="chapter-header">
     <h1>Overview &amp; Classic Forever 1.60.1 / 1.60.2 Meta</h1>
     <span class="chapter-num">Chapter I</span>
@@ -101,7 +128,7 @@
 </section>
 
 <!-- ==================== CHAPTER 2: LEVELING ROADMAP ==================== -->
-<section class="chapter-break">
+<section id="ch2" class="chapter-break">
   <div class="chapter-header">
     <h1>1&ndash;60 Horde Leveling Roadmap &amp; EU PvP Survival</h1>
     <span class="chapter-num">Chapter II</span>
@@ -215,7 +242,7 @@
 </section>
 
 <!-- ==================== CHAPTER 3: GEAR PROGRESSION (PART 1) ==================== -->
-<section class="chapter-break">
+<section id="ch3" class="chapter-break">
   <div class="chapter-header">
     <h1>Complete Gear Progression (All Slots, Every 2&ndash;5 Levels)</h1>
     <span class="chapter-num">Chapter III</span>
@@ -494,7 +521,7 @@
 </section>
 
 <!-- ==================== CHAPTER 4: TALENT BUILDS & DUAL SPEC ==================== -->
-<section class="chapter-break">
+<section id="ch4" class="chapter-break">
   <div class="chapter-header">
     <h1>Talent Builds &amp; Level-by-Level Point Order</h1>
     <span class="chapter-num">Chapter IV</span>
@@ -561,7 +588,7 @@
 </section>
 
 <!-- ==================== CHAPTER 5: SPELLS, QUESTS & GOLD PLAN ==================== -->
-<section class="chapter-break">
+<section id="ch5" class="chapter-break">
   <div class="chapter-header">
     <h1>Spell Training Priority, Class Quests &amp; Lv 40 Gold Plan</h1>
     <span class="chapter-num">Chapter V</span>
@@ -628,7 +655,7 @@
 </section>
 
 <!-- ==================== CHAPTER 6: PROFESSIONS, CONSUMABLES & ADDONS ==================== -->
-<section class="chapter-break">
+<section id="ch6" class="chapter-break">
   <div class="chapter-header">
     <h1>Professions, Secondary Skills, Consumables &amp; Addons</h1>
     <span class="chapter-num">Chapter VI</span>
@@ -704,7 +731,7 @@
 </section>
 
 <!-- ==================== CHAPTER 7: ROTATION, PVP MATCHUPS & MACROS ==================== -->
-<section class="chapter-break">
+<section id="ch7" class="chapter-break">
   <div class="chapter-header">
     <h1>Combat Rotation, EU PvP 1v1 Matchups &amp; Macros</h1>
     <span class="chapter-num">Chapter VII</span>
@@ -794,13 +821,24 @@
   </div>
 
   <div class="callout">
-    <div class="callout-title">Final Quick-Start Checklist</div>
-    1. Park your Hunter at <strong>Lv 35</strong> in Undercity/Orgrimmar (Artisan professions + rested XP). &bull;
-    2. Mail your new Undead Priest <strong>4 bags, Lesser Magic Wand (Lv 5), Greater Magic Wand (Lv 13), and 10g</strong>. &bull;
-    3. Level <strong>Spirit Tap (5/5) &rarr; Wand Spec (5/5)</strong> first, eat crafted Cooking food for the Forever XP buff, and do <strong>one quest-loaded clear</strong> of each Classic + Forever dungeon. &bull;
-    4. Hit <strong>Level 40 with 140&ndash;150g</strong> &rarr; buy <strong>Mount + Dual Spec (50g)</strong> &rarr; respec Primary into <strong>Shadowform</strong> and Secondary into <strong>Discipline (Penance) Healer</strong>!
+    <div class="callout-title">Interactive Milestone &amp; Gold Checklist (Auto-Saved in Browser)</div>
+    <div class="checklist-grid">
+      <label class="check-item"><input type="checkbox" id="ck1" /> Park Hunter at Lv 35 in Undercity/Org + Artisan professions</label>
+      <label class="check-item"><input type="checkbox" id="ck2" /> Mail 4 bags + Lesser Magic Wand (Lv 5) + Greater Magic Wand (Lv 13) + 10g</label>
+      <label class="check-item"><input type="checkbox" id="ck3" /> Hit Lv 10–14 Spirit Tap (5/5) &amp; Lv 15–19 Wand Specialization (5/5)</label>
+      <label class="check-item"><input type="checkbox" id="ck4" /> Clear Ruins of Lordaeron (15–20) + Wailing Caverns (Crescent Staff)</label>
+      <label class="check-item"><input type="checkbox" id="ck5" /> Train baseline Devouring Plague (Lv 20) &amp; unlock Insignia of the Horde (Rank 2)</label>
+      <label class="check-item"><input type="checkbox" id="ck6" /> Clear Blackfathom Deeps for Gravestone Scepter (Lv 22) + Shadowfang Keep</label>
+      <label class="check-item"><input type="checkbox" id="ck7" /> Train Shadow Word: Death (Lv 32) &amp; clear SM Lib/Cath + The Drowned City</label>
+      <label class="check-item"><input type="checkbox" id="ck8" /> Hit Lv 40 with 140–150g &rarr; Buy Mount + Dual Spec (50g) + Respec Shadowform!</label>
+      <label class="check-item"><input type="checkbox" id="ck9" /> Clear Krol'dok (40–45) + Alcaz Prison (48–53) + Lv 50 Sunken Temple Priest Quest</label>
+      <label class="check-item"><input type="checkbox" id="ck10" /> Win 1 AV at Lv 51 (Wand of Biting Cold) &rarr; Heal BRD/Blackmaw/Shaper's Terrace in Disc!</label>
+    </div>
   </div>
 </section>
+</div>
 
+<script src="data.js"></script>
+<script src="app.js"></script>
 </body>
 </html>

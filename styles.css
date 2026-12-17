@@ -592,3 +592,324 @@ code {
 .toc-text .badge {
   color: #ffffff;
 }
+
+/* ==================== INTERACTIVE WEB GRIMOIRE & WOW TOOLTIPS ==================== */
+@media screen {
+  body {
+    background: #130b1e;
+    padding-bottom: 48px;
+  }
+
+  .web-toolbar {
+    position: sticky;
+    top: 0;
+    z-index: 900;
+    background: rgba(17, 9, 27, 0.96);
+    backdrop-filter: blur(8px);
+    border-bottom: 1.5px solid var(--gold-500);
+    padding: 8px 16px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.45);
+  }
+
+  .toolbar-brand {
+    font-family: 'Cinzel', Georgia, serif;
+    font-size: 10pt;
+    font-weight: 700;
+    color: var(--gold-400);
+    letter-spacing: 0.06em;
+  }
+
+  .toolbar-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    align-items: center;
+  }
+
+  .toolbar-nav a {
+    color: #dcd2f0;
+    text-decoration: none;
+    font-size: 7.8pt;
+    font-weight: 600;
+    padding: 4px 8px;
+    border-radius: 4px;
+    border: 1px solid rgba(226, 190, 104, 0.25);
+    background: rgba(43, 24, 68, 0.65);
+    transition: all 0.15s ease;
+  }
+
+  .toolbar-nav a:hover {
+    background: var(--void-700);
+    border-color: var(--gold-400);
+    color: #ffffff;
+  }
+
+  .toolbar-nav a.pdf-btn {
+    background: linear-gradient(135deg, #a77e22, var(--gold-500));
+    color: #140a21;
+    border-color: var(--gold-400);
+    font-weight: 700;
+  }
+
+  .toolbar-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+
+  #grimoire-search {
+    background: #1f1331;
+    border: 1px solid rgba(226, 190, 104, 0.4);
+    color: #ffffff;
+    font-size: 8pt;
+    padding: 4px 9px;
+    border-radius: 4px;
+    width: 175px;
+    outline: none;
+  }
+
+  #grimoire-search:focus {
+    border-color: var(--gold-400);
+    box-shadow: 0 0 0 2px rgba(226, 190, 104, 0.2);
+  }
+
+  .filter-btn {
+    background: #241439;
+    border: 1px solid rgba(183, 148, 244, 0.35);
+    color: #ddd6fe;
+    font-size: 7.4pt;
+    font-weight: 700;
+    padding: 4px 8px;
+    border-radius: 4px;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+
+  .filter-btn.active {
+    background: var(--gold-500);
+    color: #140a21;
+    border-color: var(--gold-400);
+  }
+
+  .page-sheet {
+    max-width: 214mm;
+    margin: 18px auto;
+    background: var(--paper);
+    padding: 14mm 14mm 16mm;
+    border-radius: 6px;
+    box-shadow: 0 14px 40px rgba(0, 0, 0, 0.55);
+    border: 1px solid rgba(226, 190, 104, 0.3);
+  }
+
+  .cover-page {
+    margin: 18px auto;
+    border-radius: 6px;
+    box-shadow: 0 18px 48px rgba(0, 0, 0, 0.65);
+  }
+
+  .hover-hint {
+    background: linear-gradient(90deg, #2b1844, #3b1c63);
+    color: #f4f0fb;
+    border: 1px solid var(--gold-500);
+    border-radius: 5px;
+    padding: 7px 12px;
+    margin-bottom: 10px;
+    font-size: 8.2pt;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .hover-hint strong {
+    color: var(--gold-400);
+  }
+}
+
+/* Interactive WoW Links */
+.wow-link {
+  cursor: help;
+  border-bottom: 1px dotted currentColor;
+  font-weight: 600;
+  transition: background 0.12s ease;
+  border-radius: 2px;
+  padding: 0 1px;
+}
+
+.wow-link:hover {
+  background: rgba(109, 40, 217, 0.14);
+}
+
+.wow-item.rarity-uncommon { color: #15803d; }
+.wow-item.rarity-rare { color: #1d4ed8; }
+.wow-item.rarity-epic { color: #7e22ce; }
+.wow-item.rarity-common { color: #374151; }
+.wow-spell { color: #5b21b6; }
+.wow-dungeon { color: #9a5b00; }
+
+/* Floating Genuine WoW Tooltip */
+.wow-tooltip {
+  position: fixed;
+  z-index: 9999;
+  max-width: 340px;
+  min-width: 240px;
+  background: linear-gradient(180deg, rgba(16, 10, 26, 0.98) 0%, rgba(10, 6, 18, 0.98) 100%);
+  border: 1.5px solid #c89d3c;
+  border-radius: 6px;
+  padding: 10px 12px;
+  color: #e5dff2;
+  font-size: 8.3pt;
+  line-height: 1.44;
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.78), 0 0 0 1px rgba(167, 139, 250, 0.25) inset;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(4px);
+  transition: opacity 0.12s ease, transform 0.12s ease;
+}
+
+.wow-tooltip.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.wt-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 3px;
+}
+
+.wt-title {
+  font-family: 'Cinzel', Georgia, serif;
+  font-size: 10pt;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.wt-title.rarity-common { color: #ffffff; }
+.wt-title.rarity-uncommon { color: #1eff00; }
+.wt-title.rarity-rare { color: #38bdf8; }
+.wt-title.rarity-epic { color: #c084fc; }
+.wt-spell-title { color: #c4b5fd; }
+.wt-dungeon-title { color: #fcd34d; }
+
+.wt-meta {
+  font-size: 7.6pt;
+  color: #a79bc2;
+  margin-bottom: 5px;
+}
+
+.wt-stat {
+  color: #4ade80;
+  font-weight: 500;
+  font-size: 8pt;
+}
+
+.wt-divider {
+  height: 1px;
+  background: linear-gradient(90deg, rgba(226, 190, 104, 0.5), rgba(167, 139, 250, 0.2), transparent);
+  margin: 7px 0;
+}
+
+.wt-section-label {
+  font-size: 7pt;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--gold-400);
+  margin-bottom: 2px;
+}
+
+.wt-source {
+  color: #f3effb;
+  font-size: 8pt;
+}
+
+.wt-tip {
+  margin-top: 6px;
+  padding-top: 5px;
+  border-top: 1px dashed rgba(226, 190, 104, 0.3);
+  color: #fde68a;
+  font-size: 7.7pt;
+}
+
+.wt-tip strong {
+  color: var(--gold-400);
+}
+
+/* Macro Copy Button */
+.macro-wrap {
+  position: relative;
+}
+
+.copy-btn {
+  position: absolute;
+  top: 5px;
+  right: 6px;
+  background: rgba(226, 190, 104, 0.18);
+  border: 1px solid rgba(226, 190, 104, 0.45);
+  color: var(--gold-400);
+  font-size: 7pt;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.copy-btn:hover {
+  background: var(--gold-500);
+  color: #140a21;
+}
+
+/* Interactive Checklist */
+.checklist-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px 12px;
+  margin-top: 6px;
+}
+
+.check-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  font-size: 8.1pt;
+  color: var(--ink-700);
+  cursor: pointer;
+}
+
+.check-item input[type="checkbox"] {
+  margin-top: 2px;
+  accent-color: var(--void-600);
+  width: 13px;
+  height: 13px;
+}
+
+@media print {
+  .web-toolbar,
+  .hover-hint,
+  .wow-tooltip,
+  .copy-btn {
+    display: none !important;
+  }
+
+  .page-sheet {
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    box-shadow: none;
+    border: none;
+    background: transparent;
+  }
+
+  .wow-link {
+    border-bottom: none;
+  }
+}

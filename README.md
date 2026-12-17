@@ -4,10 +4,14 @@
 
 A stylized, collector's-edition **17-page PDF guide** for leveling and playing an **Undead Shadow Priest** (with **Level 40 Discipline/Penance Dual Spec**) on **EU PvP servers** in **WoW Classic Forever (Patch 1.60.1 / 1.60.2 — accurate as of December 17, 2026)**.
 
-## Download the Stylized PDF
+## Interactive Web Grimoire (Live Hover Tooltips!) & Stylized PDF
 
-- **[Undead_Shadow_Priest_Forever_Guide.pdf](./Undead_Shadow_Priest_Forever_Guide.pdf)** — Ready-to-read / print A4 stylized PDF with custom Undead WoW Forever artwork.
-- **[guide.html](./guide.html)** — Interactive browser source (paired with `styles.css` and `assets/`).
+- **Interactive Live Guide (Hover Tooltips + Gear Filter + Checklist):** [https://dssidhu2206.github.io/undead-shadow-priest-forever-guide/](https://dssidhu2206.github.io/undead-shadow-priest-forever-guide/)
+  - Hover over **any Item** for a WoW-style rarity tooltip with exact stats, `GUARANTEED` / `DROP` / `AH` badge, NPC/boss/quest coordinates, and Forever 1.60.2 tips.
+  - Hover over **any Spell / Talent** or **Dungeon** for mechanics, cooldowns, entrance coordinates, and key Shadow loot.
+  - Filter gear tables by source (`All`, `Guaranteed`, `Drop`, `AH`), search live, copy macros in 1 click, and track your leveling milestones (auto-saved in your browser).
+- **Stylized 17-Page PDF:** [Undead_Shadow_Priest_Forever_Guide.pdf](./Undead_Shadow_Priest_Forever_Guide.pdf)
+- **Web Source:** [index.html](./index.html) (`data.js`, `app.js`, `styles.css`, `assets/`)
 
 ## What's Inside
 
