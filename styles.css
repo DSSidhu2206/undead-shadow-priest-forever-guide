@@ -28,18 +28,23 @@
   size: A4;
   margin: 13mm 12mm 15mm 12mm;
   @bottom-left {
-    content: "THE FORSAKEN GRIMOIRE — UNDEAD SHADOW PRIEST (WOW CLASSIC FOREVER 1.60)";
+    content: "THE FORSAKEN GRIMOIRE — UNDEAD SHADOW PRIEST (WOW CLASSIC FOREVER 1.60.2)";
     font-family: 'Inter', -apple-system, sans-serif;
-    font-size: 7pt;
-    letter-spacing: 0.06em;
-    color: #7c7290;
+    font-size: 7.5pt;
+    font-weight: 500;
+    letter-spacing: 0.05em;
+    color: #4a415d;
+    border-top: 0.6pt solid #d8d0e6;
+    padding-top: 3pt;
   }
   @bottom-right {
     content: "Page " counter(page) " of " counter(pages);
     font-family: 'Inter', -apple-system, sans-serif;
-    font-size: 7.5pt;
-    font-weight: 600;
-    color: #42246a;
+    font-size: 8.5pt;
+    font-weight: 700;
+    color: #2b1844;
+    border-top: 0.6pt solid #d8d0e6;
+    padding-top: 3pt;
   }
 }
 
@@ -204,6 +209,65 @@ body {
 }
 
 /* ==================== HEADINGS & CHAPTERS ==================== */
+.web-page-divider,
+.cover-page-num {
+  display: none;
+}
+
+@media screen {
+  .cover-page-num {
+    display: inline-block;
+    position: absolute;
+    top: 13mm;
+    right: 14mm;
+    z-index: 3;
+    background: rgba(17, 9, 27, 0.85);
+    border: 1px solid rgba(226, 190, 104, 0.55);
+    color: var(--gold-400);
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 7.5pt;
+    font-weight: 700;
+    padding: 3px 9px;
+    border-radius: 999px;
+    letter-spacing: 0.04em;
+  }
+
+  .web-page-divider {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 26px 0 14px;
+    color: var(--void-700);
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 7.6pt;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  .web-page-divider:first-of-type {
+    margin-top: 6px;
+  }
+
+  .web-page-divider::before,
+  .web-page-divider::after {
+    content: "";
+    flex: 1;
+    height: 1.5px;
+    background: linear-gradient(90deg, transparent, var(--gold-500), transparent);
+  }
+
+  .web-page-divider span {
+    background: var(--void-900);
+    color: var(--gold-400);
+    border: 1px solid var(--gold-500);
+    padding: 3px 11px;
+    border-radius: 999px;
+    white-space: nowrap;
+    box-shadow: 0 2px 6px rgba(28, 16, 43, 0.16);
+  }
+}
+
 .chapter-break {
   page-break-before: always;
 }
@@ -457,6 +521,51 @@ tbody tr:nth-child(even) {
 
 .gear-table td {
   padding: 3.6px 5.5px;
+}
+
+.talent-matrix {
+  font-size: 6.9pt;
+  line-height: 1.25;
+  margin: 4px 0 6px;
+}
+
+.talent-matrix th {
+  padding: 3px 4.5px;
+  font-size: 6.7pt;
+}
+
+.talent-matrix td {
+  padding: 1.9px 4.5px;
+}
+
+.talent-matrix tr.tree-divider td {
+  background: var(--void-200);
+  color: var(--void-900);
+  font-family: 'Cinzel', Georgia, serif;
+  font-weight: 700;
+  font-size: 7.4pt;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 3px 5px;
+}
+
+.talent-matrix tr.total-row td {
+  background: var(--void-900);
+  color: var(--gold-400);
+  font-weight: 700;
+  border-top: 1.5px solid var(--gold-500);
+}
+
+.pt-cell {
+  text-align: center;
+  font-family: 'JetBrains Mono', monospace;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.pt-zero {
+  color: #a39bb2;
+  font-weight: 400;
 }
 
 td.slot-col {
